@@ -15,7 +15,7 @@ let equipos = [];
 let indiceEdicion = -1;
 
 function validarEquipo(e) {
-  return typeof e.nombre === "string" && e.nombre.trim().length > 0 &&
+  return e && typeof e.nombre === "string" && e.nombre.trim().length > 0 &&
     e.nombre.length <= 120 && Number.isInteger(e.cantidad) && e.cantidad >= 1 &&
     Number.isFinite(e.potencia) && e.potencia > 0 &&
     Number.isFinite(e.horas) && e.horas >= 0 && e.horas <= 24 &&
@@ -92,6 +92,10 @@ function actualizar() {
     consumos.push({ nombre: e.nombre, semanal: c.semanal });
     const fila = document.createElement("tr");
     celda(fila, e.nombre);
+    celda(fila, String(e.cantidad));
+    celda(fila, formato(e.potencia));
+    celda(fila, String(e.horas));
+    celda(fila, String(e.dias));
     celda(fila, formato(c.potencia) + " W");
     celda(fila, formato(c.diaria));
     celda(fila, formato(c.semanal));
@@ -118,6 +122,7 @@ function actualizar() {
   resultado.appendChild(titulo);
   [
     ["Potencia nominal total", totalPotencia, " W"],
+    ["Demanda máxima estimada (simultaneidad total)", equipos.filter(e=>e.horas>0).reduce((a,e)=>a+e.cantidad*e.potencia,0), " W"],
     ["Energía de un día de operación", totalDiaria, " kWh"],
     ["Energía semanal", totalSemanal, " kWh"],
     ["Promedio diario semanal", promedioDiario, " kWh/día"],
@@ -130,6 +135,8 @@ function actualizar() {
   const nota = document.createElement("small");
   nota.textContent = "Estimación mensual = consumo semanal × semanas activas ÷ 12. Promedio anual, no consumo de un mes específico.";
   resultado.appendChild(nota);
+  const demandaNota=document.createElement("p"); demandaNota.textContent="La potencia nominal suma todos los equipos. La demanda máxima estimada es una cota bajo el supuesto de uso simultáneo a potencia nominal de los equipos con horas de operación positivas. No es demanda medida ni predicción de coincidencia horaria."; resultado.appendChild(demandaNota);
+  $("escenario-activo").textContent=EcoState.get().active==="aula-demo"?"Aula académica hipotética (editable)":"Proyecto personalizado";
 
   consumos.sort((a, b) => b.semanal - a.semanal);
   consumos.forEach((dato) => {
@@ -158,7 +165,7 @@ function actualizar() {
     grafica.textContent = "Agrega equipos para visualizar el consumo.";
     const fila = document.createElement("tr");
     const vacia = celda(fila, "Todavía no hay equipos registrados.");
-    vacia.colSpan = 5;
+    vacia.colSpan = 9;
     tabla.appendChild(fila);
   }
   document.dispatchEvent(new Event("eco-solare-inventario-actualizado"));
@@ -215,8 +222,15 @@ botonExportar.addEventListener("click", () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
   mensaje.textContent = "Inventario exportado a CSV.";
 });
+async function cambiarEscenario(id,reset=false){
+  if(reset&&!confirm("¿Restaurar el aula hipotética? Se perderán únicamente los cambios del aula."))return;
+  try {let seed={}; if(id==="aula-demo"){const r=await fetch("./datos/aula-demostracion.json");if(!r.ok)throw Error("datos");seed=await r.json();} const saved=EcoState.switchScenario(id,seed,reset); cancelarEdicion(); cargar(); document.dispatchEvent(new Event("eco-solare-escenario-cambiado")); actualizar(); mensaje.textContent=saved?"Escenario seleccionado.":"Escenario disponible en memoria; no se pudo guardar."; }catch{mensaje.textContent="No fue posible cargar el escenario."}
+}
+$("cargar-aula").addEventListener("click",()=>cambiarEscenario("aula-demo"));
+$("proyecto-personal").addEventListener("click",()=>cambiarEscenario("personal"));
+$("restaurar-aula").addEventListener("click",()=>cambiarEscenario("aula-demo",true));
 cargar();
 actualizar();
 
-window.addEventListener("storage",e=>{if(e.key===EcoState.KEY){cargar();actualizar();}});
-window.addEventListener("pageshow",()=>{cargar();actualizar();});
+window.addEventListener("storage",e=>{if(e.key===EcoState.KEY){cargar();document.dispatchEvent(new Event("eco-solare-escenario-cambiado"));actualizar();}});
+window.addEventListener("pageshow",()=>{cargar();document.dispatchEvent(new Event("eco-solare-escenario-cambiado"));actualizar();});
