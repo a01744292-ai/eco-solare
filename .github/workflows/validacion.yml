@@ -2,7 +2,7 @@ name: Validacion TE1020
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, develop/te1020-final]
     paths:
       - 'tests/**'
       - '.github/workflows/validacion.yml'
@@ -28,9 +28,16 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
       - run: npx playwright install --with-deps ${{ matrix.browser }}
-      - name: Test published site
+      - name: Serve candidate revision
+        if: github.ref != 'refs/heads/main'
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/eco-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Test published site or candidate
         run: npx playwright test tests/te1020.spec.cjs --browser=${{ matrix.browser }} --workers=2 --reporter=list,html,json --trace=retain-on-failure
         env:
+          ECO_URL: ${{ github.ref == 'refs/heads/main' && 'https://a01744292-ai.github.io/eco-solare/' || 'http://127.0.0.1:8765/' }}
           PLAYWRIGHT_JSON_OUTPUT_FILE: results.json
           PLAYWRIGHT_HTML_OPEN: never
       - uses: actions/upload-artifact@v4
