@@ -1,0 +1,44 @@
+name: Validacion TE1020
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/**'
+      - '.github/workflows/validacion.yml'
+      - 'index.html'
+      - 'js/**'
+      - 'facturacion/**'
+      - 'laboratorio-solar.html'
+      - 'assets/**'
+permissions:
+  contents: read
+jobs:
+  playwright:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Test published site
+        run: npx playwright test tests/te1020.spec.cjs --browser=${{ matrix.browser }} --workers=2 --reporter=list,html,json --trace=retain-on-failure
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: results.json
+          PLAYWRIGHT_HTML_OPEN: never
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: te1020-${{ matrix.browser }}
+          path: |
+            playwright-report/
+            test-results/
+            results.json
+          retention-days: 14
