@@ -30,12 +30,12 @@ function consumo(e) {
   };
 }
 function guardar() {
-  try { localStorage.setItem(CLAVE, JSON.stringify(equipos)); return true; }
+  try { return EcoState.set("inventory", equipos); }
   catch { mensaje.textContent = "No se pudieron guardar los datos en este navegador."; return false; }
 }
 function cargar() {
   try {
-    const datos = JSON.parse(localStorage.getItem(CLAVE) || "[]");
+    const datos = EcoState.get().inventory;
     equipos = Array.isArray(datos) ? datos.filter(validarEquipo) : [];
   } catch {
     equipos = [];
@@ -111,7 +111,7 @@ function actualizar() {
   });
 
   const promedioDiario = totalSemanal / 7;
-  const mensual = totalSemanal * 365 / (7 * 12);
+  const mensual = totalSemanal * EcoState.get().solar["semanas-activas"] / 12;
   resultado.replaceChildren();
   const titulo = document.createElement("h3");
   titulo.textContent = "Resumen del inventario";
@@ -128,7 +128,7 @@ function actualizar() {
     resultado.appendChild(p);
   });
   const nota = document.createElement("small");
-  nota.textContent = "Estimación mensual = consumo semanal × 365 ÷ (7 × 12). Supone el mismo patrón semanal durante todo el año; no considera vacaciones ni cambios estacionales.";
+  nota.textContent = "Estimación mensual = consumo semanal × semanas activas ÷ 12. Promedio anual, no consumo de un mes específico.";
   resultado.appendChild(nota);
 
   consumos.sort((a, b) => b.semanal - a.semanal);
@@ -165,7 +165,7 @@ function actualizar() {
   botonExportar.disabled = equipos.length === 0;
   botonBorrar.disabled = equipos.length === 0;
   const resumenPrincipal = $("consumo-resumen-principal");
-  if (resumenPrincipal) resumenPrincipal.textContent = equipos.length ? formato(totalSemanal) + " kWh/semana" : "Por calcular";
+  EcoState.summary();
 }
 formulario.addEventListener("submit", (evento) => {
   evento.preventDefault();
@@ -217,3 +217,6 @@ botonExportar.addEventListener("click", () => {
 });
 cargar();
 actualizar();
+
+window.addEventListener("storage",e=>{if(e.key===EcoState.KEY){cargar();actualizar();}});
+window.addEventListener("pageshow",()=>{cargar();actualizar();});
