@@ -1,0 +1,37 @@
+{
+  "solar": [
+    {
+      "id": "implan-2021",
+      "institution": "IMPLAN Culiacán",
+      "title": "Programa de Desarrollo Urbano del Centro de Población de Culiacán",
+      "year": 2021,
+      "page": 40,
+      "table": 2,
+      "sourceDataset": "Global Solar Atlas, 2020",
+      "location": "Ciudad de Culiacán, Sinaloa",
+      "metric": "Irradiación horizontal global",
+      "annual": 2121,
+      "daily": 5.81,
+      "unit": "kWh/m²/día",
+      "period": "Promedio anual; periodo climatológico exacto no especificado en la tabla",
+      "url": "https://implanculiacan.mx/descargas/planes/PDUCPC_2021/01%20DOCUMENTO/PDUCPC%202021.pdf#page=40"
+    },
+    {
+      "id": "implan-2026",
+      "institution": "IMPLAN Culiacán",
+      "title": "Programa de Desarrollo Urbano de Culiacán",
+      "year": 2026,
+      "page": 71,
+      "table": 11,
+      "location": "Culiacán, Sinaloa",
+      "metric": "Radiación global",
+      "annual": 2121,
+      "daily": 5.8,
+      "unit": "kWh/m²/día",
+      "period": "Promedio anual; periodo climatológico exacto no indicado",
+      "url": "https://implanculiacan.mx/descargas/planes/PDUCPC_2026/Programa_de_Desarrollo_Urbano_de_Culiacan_vf.pdf#page=71"
+    }
+  ],
+  "method": "HSP equivalentes = irradiación diaria / irradiancia de referencia de 1 kW/m². Referencia horizontal, no irradiación sobre plano inclinado ni medición del sitio.",
+  "consulted": "2026-12-02"
+}
