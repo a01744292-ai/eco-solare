@@ -106,7 +106,7 @@ function draw3d(){
  scene.setAttribute("viewBox",[Math.min(...xs)-pad,Math.min(...ys)-pad,Math.max(...xs)-Math.min(...xs)+2*pad,Math.max(...ys)-Math.min(...ys)+2*pad].join(" "));
  scene.innerHTML=out;
 }
-function setView(v){viewMode=v;svg.hidden=v==="3d";scene.hidden=v!=="3d";$("orbitControls").hidden=v!=="3d";$("view2d").setAttribute("aria-pressed",v==="2d");$("view3d").setAttribute("aria-pressed",v==="3d");$("viewHint").textContent=v==="3d"?"Arrastra para girar la vista. La inclinación de los paneles se conserva en 15°. Regresa a 2D para editar el terreno.":"La parte superior del plano representa el norte. Cambia a 3D para observar la inclinación y los espacios libres.";draw3d()}
+function setView(v){viewMode=v;svg.toggleAttribute("hidden",v==="3d");scene.toggleAttribute("hidden",v!=="3d");$("orbitControls").hidden=v!=="3d";$("view2d").setAttribute("aria-pressed",v==="2d");$("view3d").setAttribute("aria-pressed",v==="3d");$("viewHint").textContent=v==="3d"?"Arrastra para girar la vista. La inclinación de los paneles se conserva en 15°. Regresa a 2D para editar el terreno.":"La parte superior del plano representa el norte. Cambia a 3D para observar la inclinación y los espacios libres.";draw3d()}
 $("view2d").onclick=()=>setView("2d");$("view3d").onclick=()=>setView("3d");
 $("orbitLeft").onclick=()=>{azimuth-=15;draw3d()};$("orbitRight").onclick=()=>{azimuth+=15;draw3d()};
 $("elevation").oninput=()=>{elev=Number($("elevation").value);draw3d()};
