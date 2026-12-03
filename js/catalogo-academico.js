@@ -18,6 +18,7 @@ $('catalogo-modelo').addEventListener('change',()=>{
  const x=registros.find(y=>y.id===$('catalogo-modelo').value),out=$('catalogo-ficha');out.replaceChildren();
  if(!x)return;
  const rows=[['Modelo',x.modelo],['Categoría',x.tipo], [x.magnitud,x.valor+' '+x.unidad],['Región',x.region],['Origen',x.origen],['Consulta',x.fecha],['Precio',x.precio===null?'No verificado':x.precio+' '+x.moneda+' (estimación histórica)'],['IVA',x.iva??'No verificado'],['Fecha del precio',x.fechaPrecio??'No verificada'],['Proveedor',x.proveedor??'No verificado'],['Disponibilidad',x.disponibilidad],['Base del precio',x.base??'Sin cotización verificada'],['Tipo de cambio',x.tipoCambio?x.tipoCambio.value+' MXN/USD — '+x.tipoCambio.date:'No aplica / no verificado'],['Otros parámetros técnicos','No verificados; no inferir compatibilidad'],['Limitaciones',x.nota??'Referencia académica, no certificación de instalación']];
+ rows.push(...Object.entries(x.especificaciones??{}));
  for(const [k,v] of rows){const p=document.createElement('p');p.textContent=k+': '+v;out.append(p);}
  const link=document.createElement('a');link.href=x.fuente;link.textContent='Fuente documental';link.target='_blank';link.rel='noopener noreferrer';out.append(link);
 });
