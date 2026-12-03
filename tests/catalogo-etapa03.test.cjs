@@ -1,0 +1,13 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const C=require('../facturacion/catalogo-motor.js');
+const d=require('../facturacion/catalogo-syscom-2026-12-03.json');
+const m=require('../facturacion/compatibilidad-documental.json');
+test('16 modelos e identificadores únicos',()=>{assert.equal(d.products.length,16);assert.equal(new Set(d.products.map(p=>p.model)).size,16);assert.equal(new Set(d.products.map(p=>p.id)).size,16)});
+test('precios originales y moneda',()=>{assert.equal(d.currency,'MXN');assert.equal(d.sourceDate,'2026-12-03');assert.equal(d.taxIncluded,false);assert.deepEqual(d.products.map(p=>p.costCentavos),[173182,188434,191554,267705,241431,249675,294428,254385,252619,900773,1543274,1454840,2194055,1373860,2684042,215179])});
+test('IVA, redondeo e incremento únicos',()=>{assert.equal(C.unitMXN(173182),2730);assert.equal(C.unitMXN(10000),260);assert.equal(C.unitMXN(267705),4160);assert.throws(()=>C.unitMXN(null));assert.throws(()=>C.unitMXN(-1))});
+test('presupuesto parcial y costos desconocidos',()=>{const q=C.estimate(d,[{model:'EPL37024AL',quantity:2},{model:'DESCONOCIDO',quantity:1}]);assert.equal(q.totalKnownMXN,5460);assert.equal(q.lines[1].subtotalMXN,null);assert.equal(q.complete,false)});
+test('partidas duplicadas o inválidas',()=>{assert.throws(()=>C.estimate(d,[{model:'EPL37024AL',quantity:1},{model:'EPL37024AL',quantity:2}]));assert.throws(()=>C.estimate(d,[{model:'EPL37024AL',quantity:0}]))});
+test('referencias y restricciones conservadas',()=>{for(const p of d.products){assert.ok(p.academicTechnicalReference.url);assert.equal(p.eligibleForAutomaticRecommendation,false);assert.equal(C.reference(p).technicalValidation,p.technicalValidation)}});
+test('matriz documental sin falsas certificaciones',()=>{assert.equal(m.panelInverter.length,27);assert.equal(new Set(m.panelInverter.map(x=>x.panel+'|'+x.inverter)).size,27);assert.ok(m.panelInverter.every(x=>x.status==='insufficient-information'));assert.equal(m.accessories.status,'pending')});
+test('comparación espacial separada de recomendación eléctrica',()=>{const p=C.panels(d);assert.ok(p.length>0);assert.ok(p.every(x=>x.w>0&&x.l>0&&x.b>0&&x.eligibleForAutomaticRecommendation===false&&x.pack===null));assert.ok(p.every(x=>x.panelEstimateMXN===C.unitMXN(x.costCentavos)))});
