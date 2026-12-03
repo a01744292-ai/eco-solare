@@ -11,6 +11,7 @@ on:
       - 'facturacion/**'
       - 'laboratorio-solar.html'
       - 'assets/**'
+      - 'docs/etapa06-ux-auditoria.md'
 permissions:
   contents: read
 jobs:
