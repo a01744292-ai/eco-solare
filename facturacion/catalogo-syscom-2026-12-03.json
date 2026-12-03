@@ -22,7 +22,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "EPL37024AL",
+        "url": "https://redcomtech.com/producto/modulo-solar-370-w-24-vcc-monocristalino-celdas-grado-a-1500-v-dc-max/",
+        "kind": "distributor",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 370,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "LONGI",
@@ -39,7 +48,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "LR7-54HVH-475M",
+        "url": "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-54hvh-475-490",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 475,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "ELITE SOLAR",
@@ -56,7 +74,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "ETN760TBHGL480W",
+        "url": "https://www.tmsmx.com/panel-solar-de-480-w/",
+        "kind": "distributor",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 480,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "LONGI",
@@ -73,7 +100,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "LR7-60HVHL-540M",
+        "url": "https://www.longi.com/mx/products/modules/hi-mo-x10-guardian-light-design/",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 540,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "LONGI",
@@ -90,7 +126,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "LR7-72HVH-645M",
+        "url": "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 645,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "LEAPTON",
@@ -107,7 +152,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "LP182x210-M-66Q-NB",
+        "url": "https://www.leaptonpv.com/products/solarmodule/index.html",
+        "kind": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 650,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "LONGI",
@@ -124,7 +178,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "LR7-72HVH-650M",
+        "url": "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 650,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "ELITE SOLAR",
@@ -141,7 +204,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "ETN866TBH715GL",
+        "url": "https://solar.chus.com.mx/solar/tienda/modulo-solar-bifacial-715-w-48-50-v-cc-132-celdas-topcon-eficiencia-23-14-resist-chus-enr-255861",
+        "kind": "distributor",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 715,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "LEAPTON",
@@ -158,7 +230,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "LP210*210-M-66-NB",
+        "url": "https://www.leaptonpv.com/products/solarmodule/210210/index.html",
+        "kind": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 730,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -175,7 +256,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "MIN 6000TL-X2",
+        "url": "https://latam.growatt.com/products/min-2500-6000tl-x2",
+        "kind": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 6000,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -192,7 +282,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "MIN 7600TL-XH-US",
+        "url": "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 7600,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -209,7 +308,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "MIN 10000TL-X2",
+        "url": "https://latam.growatt.com/products/min-7000-10000tl-x2",
+        "kind": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "nominalPowerW": 10000,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -226,7 +334,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "APX 5.0P-B1-US",
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": null,
+        "nominalCapacityKWh": 5,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -243,7 +360,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "APX 55042-P0-US",
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf",
+        "kind": "manufacturer",
+        "consulted": "2026-12-03",
+        "nominalPowerW": null,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -260,7 +386,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "SYN 200-XH-US (variante sin confirmar)",
+        "url": "https://us.growatt.com/products/syn-200-xh-us",
+        "kind": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "nominalPowerW": null,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     },
     {
       "brand": "GROWATT",
@@ -277,7 +412,16 @@
       "commercialUrlVerified": false,
       "technicalValidation": "pending",
       "technical": null,
-      "eligibleForAutomaticRecommendation": false
+      "eligibleForAutomaticRecommendation": false,
+      "documentaryReference": {
+        "name": "APX 5.0P-B1-US Base (equivalencia SKU pendiente)",
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf",
+        "kind": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "nominalPowerW": null,
+        "nominalCapacityKWh": null,
+        "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      }
     }
   ]
 }
