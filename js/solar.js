@@ -60,6 +60,8 @@ function calcular() {
   }
   guardarAjustes();
   EcoState.summary();
+  $("hsp-origen").textContent=hsp===5.8?"5.8 HSP: coincide con la referencia horizontal municipal redondeada; no es irradiación del plano inclinado.":"Valor introducido por el usuario o supuesto inicial; no verificado para el sitio.";
+  document.dispatchEvent(new Event("eco-solare-calendario-actualizado"));
   const anual = semanal * semanas;
   const diarioPromedio = anual / 365;
   const objetivo = anual * cobertura;
@@ -90,5 +92,8 @@ $("form-solar").addEventListener("submit", e => { e.preventDefault(); calcular()
 $("recalcular-solar").addEventListener("click", calcular);
 window.addEventListener("storage", e => { if (e.key === EcoState.KEY) { leerAjustes(); calcular(); } });
 document.addEventListener("eco-solare-inventario-actualizado", calcular);
+document.addEventListener("eco-solare-escenario-cambiado",()=>{leerAjustes();calcular();});
+fetch("./datos/fuentes.json").then(r=>{if(!r.ok)throw Error("fuentes");return r.json()}).then(data=>{const box=$("fuentes-solares");box.replaceChildren();for(const f of data.solar){const p=document.createElement("p"),a=document.createElement("a");a.href=f.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=f.institution+" ("+f.year+"), p. "+f.page+", tabla "+f.table;p.append(a,document.createTextNode(": "+f.daily+" "+f.unit+". "+f.period+"."));box.appendChild(p)}const note=document.createElement("p");note.textContent=data.method+" Consulta: "+data.consulted;box.appendChild(note);$("aplicar-hsp").disabled=false}).catch(()=>{$("fuentes-solares").textContent="No fue posible recuperar las referencias; conserva un supuesto explícito."});
+$("aplicar-hsp").addEventListener("click",()=>{$("hsp").value="5.8";calcular()});
 leerAjustes();
 calcular();
