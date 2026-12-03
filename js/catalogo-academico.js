@@ -27,5 +27,6 @@ $('modelo-academico').addEventListener('submit',e=>{
  const v=Number($('teoria-v').value),i=Number($('teoria-i').value),t=Number($('teoria-t').value),en=Number($('teoria-energia').value),p=Number($('teoria-carga').value);
  if(![v,i,t,en,p].every(Number.isFinite)||[v,i,t,en].some(x=>x<0)||p<=0){put('teoria-resultados','Información insuficiente o inválida');return;}
  put('teoria-resultados','Potencia ideal: '+fmt(v*i)+' W; Energía ideal: '+fmt(v*i*t/1000)+' kWh; Autonomía teórica ideal: '+fmt(en/p)+' h. No determina compatibilidad ni autonomía real.');
+ try { const previous=EcoState.get().components; EcoState.set('components',{...previous,autonomiaTeorica:{energiaKWh:en,potenciaKW:p,horas:en/p,modelo:'ideal'}}); } catch { /* El cálculo académico permanece visible aunque no se pueda guardar. */ }
 });
 cargar();
