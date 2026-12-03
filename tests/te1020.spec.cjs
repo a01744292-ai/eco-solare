@@ -3,7 +3,10 @@ const fs=require('node:fs');
 const base=process.env.ECO_URL||'https://a01744292-ai.github.io/eco-solare/';
 async function open(page,path=''){
   const response=await page.goto(new URL(path,base).href,{waitUntil:'domcontentloaded'});
-  expect(response.status()).toBe(200);
+  expect(response, 'Navigation must return an HTTP response').not.toBeNull();
+  // A conditional request may reuse a valid cached representation (HTTP 304).
+  // T01 also checks the rendered title and module content, not just the status.
+  expect([200,304]).toContain(response.status());
   if(!path || path.startsWith('#')) await finishIntro(page);
 }
 async function finishIntro(page){
