@@ -107,6 +107,10 @@ function evaluar() {
   aviso(isc<=corriente
     ? "Isc de una cadena no supera el valor declarado del inversor; revisar el límite por entrada y el número de cadenas en paralelo."
     : "Atención: Isc de una cadena supera el valor de corriente introducido.");
+  const nominales = vmpCadena>=mpptmin && vmpCadena<=mpptmax && vocCadena<=maxdc && isc<=corriente;
+  $("mensaje-componentes").textContent = nominales
+    ? "Comprobaciones nominales satisfechas. Información insuficiente para confirmar compatibilidad eléctrica: faltan datos térmicos, límites por MPPT y protecciones."
+    : "Incompatibilidad nominal detectada en al menos una comprobación. Revisa los avisos; información insuficiente para certificar un diseño.";
   aviso("Relación DC/AC = "+fmt(ratio)+". Su aceptación depende del fabricante, del límite de sobredimensionamiento y del diseño.");
   aviso("Las "+cadenas+" cadenas no se asignan automáticamente a entradas MPPT. No se han validado corrientes sumadas, fusibles, conductores ni protecciones.");
   aviso("Sin coeficientes térmicos, temperaturas extremas, límites por MPPT y topología del inversor NO es posible certificar compatibilidad eléctrica.");
