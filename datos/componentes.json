@@ -16,7 +16,13 @@
       "iva": null,
       "fechaPrecio": null,
       "proveedor": null,
-      "disponibilidad": "No verificada"
+      "disponibilidad": "No verificada",
+      "especificaciones": {
+        "Eficiencia STC": "23.3 %",
+        "Masa": "21.6 kg",
+        "Dimensiones": "1800 × 1134 × 30 mm",
+        "Garantía de producto (ficha europea)": "15 años"
+      }
     },
     {
       "id": "fronius5",
@@ -32,7 +38,12 @@
       "iva": null,
       "fechaPrecio": null,
       "proveedor": null,
-      "disponibilidad": "No verificada"
+      "disponibilidad": "No verificada",
+      "especificaciones": {
+        "Masa": "15.08 kg",
+        "Dimensiones": "474 × 516 × 165 mm",
+        "Refrigeración": "Aire regulado"
+      }
     },
     {
       "id": "enphase5",
@@ -48,7 +59,32 @@
       "iva": null,
       "fechaPrecio": null,
       "proveedor": null,
-      "disponibilidad": "No verificada"
+      "disponibilidad": "No verificada",
+      "especificaciones": {
+        "Garantía anunciada en México": "15 años",
+        "Anuncio de lanzamiento": "2024-05-28"
+      }
+    },
+    {
+      "id": "fronius6",
+      "tipo": "inversor",
+      "modelo": "Fronius Primo GEN24 6.0 208-240",
+      "magnitud": "Potencia nominal de referencia",
+      "valor": 6,
+      "unidad": "kW",
+      "region": "México",
+      "fuente": "https://www.fronius.com/es-mx/mexico/energia-solar/instaladores-y-socios/datos-tecnicos/todos-los-productos/inversor/fronius-primo-gen24/primo-gen24-6%2C-d-%2C0-208-240",
+      "precio": null,
+      "moneda": null,
+      "iva": null,
+      "fechaPrecio": null,
+      "proveedor": null,
+      "disponibilidad": "No verificada",
+      "especificaciones": {
+        "Masa": "15.08 kg",
+        "Dimensiones": "474 × 516 × 165 mm",
+        "Refrigeración": "Aire regulado"
+      }
     }
   ]
 }
