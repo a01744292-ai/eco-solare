@@ -76,7 +76,7 @@ function editar(i) {
   formulario.scrollIntoView({ behavior: "smooth", block: "center" });
   $("equipo").focus();
 }
-function actualizar() {
+function actualizar(notify=true) {
   tabla.replaceChildren();
   grafica.replaceChildren();
   let totalPotencia = 0;
@@ -168,7 +168,7 @@ function actualizar() {
     vacia.colSpan = 9;
     tabla.appendChild(fila);
   }
-  document.dispatchEvent(new Event("eco-solare-inventario-actualizado"));
+  if(notify) document.dispatchEvent(new Event("eco-solare-inventario-actualizado"));
   botonExportar.disabled = equipos.length === 0;
   botonBorrar.disabled = equipos.length === 0;
   const resumenPrincipal = $("consumo-resumen-principal");
@@ -229,6 +229,7 @@ async function cambiarEscenario(id,reset=false){
 $("cargar-aula").addEventListener("click",()=>cambiarEscenario("aula-demo"));
 $("proyecto-personal").addEventListener("click",()=>cambiarEscenario("personal"));
 $("restaurar-aula").addEventListener("click",()=>cambiarEscenario("aula-demo",true));
+document.addEventListener("eco-solare-calendario-actualizado",()=>actualizar(false));
 cargar();
 actualizar();
 
