@@ -21,7 +21,18 @@
         "Eficiencia STC": "23.3 %",
         "Masa": "21.6 kg",
         "Dimensiones": "1800 × 1134 × 30 mm",
-        "Garantía de producto (ficha europea)": "15 años"
+        "Garantía de producto (ficha europea)": "15 años",
+        "Voc STC": "40.18 V",
+        "Isc STC": "15.03 A",
+        "Vmp STC": "33.16 V",
+        "Imp STC": "14.33 A",
+        "Potencia en STC": "475 Wp"
+      },
+      "verificacion": {
+        "fecha": "2026-12-03",
+        "condicion": "STC: 1000 W/m², AM1.5, 25 °C",
+        "tipo": "Ficha oficial fabricante, variante europea",
+        "url": "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-54hvh-475-490"
       }
     },
     {
@@ -42,7 +53,17 @@
       "especificaciones": {
         "Masa": "15.08 kg",
         "Dimensiones": "474 × 516 × 165 mm",
-        "Refrigeración": "Aire regulado"
+        "Refrigeración": "Aire regulado",
+        "Seguidores MPPT": "2",
+        "Potencia máxima entrada FV": "5150 W",
+        "Tensión mínima arranque CC": "80 V",
+        "Intervalo MPP publicado": "230–480 V",
+        "Tensiones CA nominales": "208 / 220 / 240 V"
+      },
+      "verificacion": {
+        "fecha": "2026-12-03",
+        "tipo": "Ficha oficial fabricante para México",
+        "url": "https://www.fronius.com/es-mx/mexico/energia-solar/instaladores-y-socios/datos-tecnicos/todos-los-productos/inversor/fronius-primo-gen24/primo-gen24-5-0-208-240"
       }
     },
     {
@@ -62,7 +83,14 @@
       "disponibilidad": "No verificada",
       "especificaciones": {
         "Garantía anunciada en México": "15 años",
-        "Anuncio de lanzamiento": "2024-05-28"
+        "Anuncio de lanzamiento": "2024-05-28",
+        "Capacidad de referencia": "5.0 kWh",
+        "Potencia nominal continua anunciada": "3.84 kVA"
+      },
+      "verificacion": {
+        "fecha": "2026-12-03",
+        "tipo": "Comunicado oficial del fabricante para México",
+        "url": "https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-launches-iq-battery-5p-mexico/"
       }
     },
     {
@@ -83,7 +111,17 @@
       "especificaciones": {
         "Masa": "15.08 kg",
         "Dimensiones": "474 × 516 × 165 mm",
-        "Refrigeración": "Aire regulado"
+        "Refrigeración": "Aire regulado",
+        "Seguidores MPPT": "2",
+        "Potencia máxima entrada FV": "6190 W",
+        "Tensión mínima arranque CC": "80 V",
+        "Intervalo MPP publicado": "230–480 V",
+        "Tensiones CA nominales": "208 / 220 / 240 V"
+      },
+      "verificacion": {
+        "fecha": "2026-12-03",
+        "tipo": "Ficha oficial fabricante para México",
+        "url": "https://www.fronius.com/es-mx/mexico/energia-solar/instaladores-y-socios/datos-tecnicos/todos-los-productos/inversor/fronius-primo-gen24/primo-gen24-6%2C-d-%2C0-208-240"
       }
     }
   ]
