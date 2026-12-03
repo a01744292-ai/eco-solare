@@ -3,6 +3,7 @@ const {test}=require("node:test");
 const assert=require("node:assert/strict");
 require("../facturacion/motor.js");
 require("../facturacion/economia-etapa05.js");
+require("../facturacion/reporte-documental.js");
 const M=globalThis.EcoEconomia,E=globalThis.EcoEngine;
 function items(){return [
  {id:"inversor",quantity:1,unit:1000,iva:16},
@@ -66,4 +67,20 @@ test("P-030 rechaza datos no finitos y horizontes fuera de rango",()=>{
  assert.equal(M.projection({...projection,cost:Infinity},E).valid,false);
  assert.equal(M.projection({...projection,years:31},E).valid,false);
  assert.equal(M.projection({...projection,rate:-1},E).valid,false);
+});
+
+test("Reporte documental: costo total permanece desconocido sin partidas",()=>{
+ const chosen={n:3,watts:1650,partial:12300,cost:12300,p:{brand:"Ejemplo",model:"Academico"}};
+ const x=globalThis.EcoReporte.build({chosen,other:null,consumption:250,annualGeneration:2000,area:10,mode:"agregado"});
+ assert.equal(x.ready,true);assert.equal(x.total,null);assert.match(x.scope,/Precio final NO disponible/);
+ assert.equal(x.kWp,1.65);assert.equal(x.kWhYear,2000);
+});
+test("Reporte documental: costo completo solo con importe agregado declarado",()=>{
+ const chosen={n:3,watts:1650,partial:12300,cost:13500,p:{brand:"Ejemplo",model:"Academico"}};
+ const x=globalThis.EcoReporte.build({chosen,other:1200,consumption:250,annualGeneration:2000,area:10,mode:"agregado"});
+ assert.equal(x.ready,true);assert.equal(x.total,13500);
+});
+test("Reporte documental: sin selección no se inventan magnitudes",()=>{
+ const x=globalThis.EcoReporte.build({chosen:null,other:null});
+ assert.equal(x.ready,false);assert.match(x.scope,/Sin propuesta/);
 });
