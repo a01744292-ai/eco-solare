@@ -5,7 +5,7 @@
   "currency": "MXN",
   "taxIncluded": false,
   "quantityBasis": "Una unidad por precio: supuesto provisional, no confirmación del proveedor.",
-  "status": "commercial-reference-only",
+  "status": "commercial-reference-with-academic-specifications",
   "products": [
     {
       "brand": "EPCOM POWERLINE",
@@ -31,6 +31,24 @@
         "nominalPowerW": 370,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 370,
+          "efficiencyPct": 22.65,
+          "dimensionsMm": [
+            1856,
+            880,
+            30
+          ],
+          "weightKg": 16.5,
+          "technology": "Monocristalino"
+        },
+        "url": "https://www.globaloffice.com.mx/app/detalle/producto/modulos-solares/modulo-solar-370-w-24-vcc-monocristalino-c/epl37024al",
+        "evidenceLevel": "distributor",
+        "consulted": "2026-12-03",
+        "notes": "Coeficientes térmicos no corroborados; fuente secundaria.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -57,6 +75,25 @@
         "nominalPowerW": 475,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 475,
+          "efficiencyPct": 23.3,
+          "dimensionsMm": [
+            1800,
+            1134,
+            30
+          ],
+          "weightKg": 21.6,
+          "technology": "HPBC 2.0",
+          "pmaxTempPctPerC": -0.26
+        },
+        "url": "https://wf-eu.longi.com/longi-solar-panels-datasheets/lr7-54hvh-475-490",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Datos nominales de referencia académica.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -83,6 +120,25 @@
         "nominalPowerW": 480,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 480,
+          "efficiencyPct": 22.2,
+          "dimensionsMm": [
+            1908,
+            1134,
+            30
+          ],
+          "weightKg": 27,
+          "technology": "TOPCon tipo N",
+          "pmaxTempPctPerC": -0.3
+        },
+        "url": "https://es.enfsolar.com/pv/panel-datasheet/crystalline/67034",
+        "evidenceLevel": "specialist-directory",
+        "consulted": "2026-12-03",
+        "notes": "Error tipográfico en identificador de 480 W; cotejar PDF original.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -109,6 +165,25 @@
         "nominalPowerW": 540,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 540,
+          "efficiencyPct": 23.9,
+          "dimensionsMm": [
+            1990,
+            1134,
+            30
+          ],
+          "weightKg": 16.3,
+          "technology": "HPBC 2.0",
+          "pmaxTempPctPerC": -0.26
+        },
+        "url": "https://static.longi.com/LR_7_60_HVHL_535_560_M_30_30_and_15_Frame_Guardian_Light_Design_BGV_02_20250625_EN_cfd3e3874c.pdf",
+        "evidenceLevel": "manufacturer-preliminary",
+        "consulted": "2026-12-03",
+        "notes": "Ficha marcada Preliminary, página 2; peso ±3%.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -135,6 +210,25 @@
         "nominalPowerW": 645,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 645,
+          "efficiencyPct": 23.9,
+          "dimensionsMm": [
+            2382,
+            1134,
+            30
+          ],
+          "weightKg": 28.5,
+          "technology": "HPBC 2.0",
+          "pmaxTempPctPerC": -0.26
+        },
+        "url": "https://wf-eu.longi.com/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Datos nominales de referencia académica.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -161,6 +255,18 @@
         "nominalPowerW": 650,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 650,
+          "efficiencyPct": 24.06,
+          "technology": "TOPCon bifacial"
+        },
+        "url": "https://stratech.com.mx/tienda/marca/leapton",
+        "evidenceLevel": "distributor",
+        "consulted": "2026-12-03",
+        "notes": "Fabricante identifica familia 650–670 W; ficha exacta pendiente.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -187,6 +293,25 @@
         "nominalPowerW": 650,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 650,
+          "efficiencyPct": 24.1,
+          "dimensionsMm": [
+            2382,
+            1134,
+            30
+          ],
+          "weightKg": 28.5,
+          "technology": "HPBC 2.0",
+          "pmaxTempPctPerC": -0.26
+        },
+        "url": "https://wf-eu.longi.com/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Estado comercial residual no verificado.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -213,6 +338,25 @@
         "nominalPowerW": 715,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 715,
+          "efficiencyPct": 23,
+          "dimensionsMm": [
+            2384,
+            1303,
+            33
+          ],
+          "weightKg": 37.5,
+          "technology": "Tipo N bifacial",
+          "pmaxTempPctPerC": -0.3
+        },
+        "url": "https://cdn.enfsolar.com/z/pp/2025/1/ktwx4ejbl653bg1/2b556065a377d786a3978337066e8996.pdf",
+        "evidenceLevel": "manufacturer-sheet-mirrored",
+        "consulted": "2026-12-03",
+        "notes": "Página 2 cotejada visualmente; eficiencia comercial 23.14% discrepante. Tabla NOCT presenta anomalía; no usar.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -239,6 +383,24 @@
         "nominalPowerW": 730,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "powerW": 730,
+          "dimensionsMm": [
+            2384,
+            1303,
+            33
+          ],
+          "weightKg": 37.5,
+          "technology": "TOPCon bifacial",
+          "pmaxTempPctPerC": -0.3
+        },
+        "url": "https://www.solar-stack.com/es/panel/leapton-energy/n-type-210x210-lp210x210-m-66-nb",
+        "evidenceLevel": "specialist-directory",
+        "consulted": "2026-12-03",
+        "notes": "Dimensiones y coeficientes discrepantes con SILYMX; ficha original pendiente.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -265,6 +427,24 @@
         "nominalPowerW": 6000,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "nominalAcPowerW": 6000,
+          "maxEfficiencyPct": 98.4,
+          "weightKg": 10.8,
+          "dimensionsMm": [
+            375,
+            350,
+            158
+          ],
+          "type": "Interconexión"
+        },
+        "url": "https://latam.growatt.com/upload/file/MIN_2500-6000TL-X2_Hoja_de_datos_MX.pdf",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Página 2 cotejada visualmente; variante MX.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -291,6 +471,18 @@
         "nominalPowerW": 7600,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "nominalAcPowerW": 7600,
+          "maxEfficiencyPct": 98.4,
+          "type": "Híbrido"
+        },
+        "url": "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf",
+        "evidenceLevel": "manufacturer-exact-text",
+        "consulted": "2026-12-03",
+        "notes": "Potencia nominal a condición AC de ficha; variante US; captura PDF no disponible.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -317,6 +509,24 @@
         "nominalPowerW": 10000,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "nominalAcPowerW": 10000,
+          "maxEfficiencyPct": 98.1,
+          "weightKg": 20,
+          "dimensionsMm": [
+            425,
+            387,
+            180
+          ],
+          "type": "Interconexión"
+        },
+        "url": "https://latam.growatt.com/upload/file/MIN_7000-10000TL-X2_Hoja_de_datos_MX_20241114.pdf",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Página 2 cotejada visualmente; revisión 2024, existe revisión 2026 pendiente de contraste.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -343,6 +553,25 @@
         "nominalPowerW": null,
         "nominalCapacityKWh": 5,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "nominalEnergyKWh": 5,
+          "chemistry": "LFP",
+          "weightKg": 50,
+          "dimensionsMm": [
+            690,
+            185,
+            295
+          ],
+          "systemDepthOfDischargePct": 90,
+          "systemWarrantyYears": 10
+        },
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_Datasheet_EN_202402.pdf",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Página 2 cotejada visualmente; DoD y garantía corresponden al sistema, no a módulo aislado.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -369,6 +598,22 @@
         "nominalPowerW": null,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "weightKg": 16,
+          "dimensionsMm": [
+            690,
+            185,
+            295
+          ],
+          "function": "Módulo de control APX"
+        },
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_Datasheet_EN_202402.pdf",
+        "evidenceLevel": "manufacturer-exact",
+        "consulted": "2026-12-03",
+        "notes": "Página 2 cotejada visualmente.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -395,6 +640,16 @@
         "nominalPowerW": null,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "function": "Interfaz de respaldo de familia SYN 200-XH-US"
+        },
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf",
+        "evidenceLevel": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "notes": "Manual enumera variantes -10, -11A, -12A, -13A; equivalencia SKU sin verificar.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     },
     {
@@ -421,6 +676,16 @@
         "nominalPowerW": null,
         "nominalCapacityKWh": null,
         "scope": "Identificación documental preliminar; no certifica compatibilidad de configuración ni confirma vigencia comercial."
+      },
+      "academicTechnicalReference": {
+        "values": {
+          "function": "Base de soporte del sistema APX"
+        },
+        "url": "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_Datasheet_EN_202402.pdf",
+        "evidenceLevel": "manufacturer-family",
+        "consulted": "2026-12-03",
+        "notes": "Base incluida en dimensiones de sistema; equivalencia SKU y contenido comercial sin verificar.",
+        "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
       }
     }
   ]
