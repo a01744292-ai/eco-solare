@@ -10,7 +10,7 @@ const fmt = x => Number.isFinite(x) ? x.toPrecision(5) : "—";
 function save() {
   const data = {};
   ids.forEach(id => data[id] = $(id).value);
-  try { if(!EcoState.set("components",data)) throw Error("storage"); }
+  try { if(!EcoState.set("components",{...EcoState.get().components,...data})) throw Error("storage"); }
   catch { $("mensaje-componentes").textContent = "No se pudieron guardar los datos en este navegador."; }
 }
 function load() {
