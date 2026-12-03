@@ -466,6 +466,7 @@
     </div>
 
     <div class="dashboard" style="max-width:950px;margin:auto;">
+      <div style="margin-bottom:20px"><h3>Escenario de trabajo</h3><p id="escenario-activo" role="status"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="button secondary" id="cargar-aula">Cargar aula de demostración</button><button type="button" class="button secondary" id="proyecto-personal">Proyecto personalizado</button><button type="button" class="button secondary" id="restaurar-aula">Restaurar aula</button></div><p><small>El aula de ejemplo es hipotética; no representa mediciones del campus. Los proyectos se guardan por separado.</small></p></div>
       <form id="form-consumo"
             style="display:grid;gap:12px;">
 
@@ -502,6 +503,7 @@
           <thead>
             <tr>
               <th>Equipo</th>
+              <th>Cantidad</th><th>W/unidad</th><th>Horas/día</th><th>Días/semana</th>
               <th>Potencia total</th>
               <th>kWh/día</th>
               <th>kWh/semana</th>
@@ -551,7 +553,7 @@
             <div class="solar-field">
               <label for="hsp">Horas solares pico (h/día)</label>
               <input id="hsp" type="number" min="0.1" max="12" step="0.1" value="5" required>
-              <small>Valor ilustrativo, no medición del sitio. Sustituir por datos de irradiación de la ubicación.</small>
+              <small>Referencia municipal horizontal: 5.8 h/día. El valor inicial de 5 es un supuesto conservado del proyecto personalizado, no una medición.</small>
             </div>
             <div class="solar-field">
               <label for="factor-rendimiento">Factor de rendimiento del sistema (%)</label>
@@ -568,6 +570,7 @@
               <input id="cobertura" type="number" min="1" max="100" step="1" value="100" required>
               <small>Porcentaje de energía anual que se pretende generar, no independencia de la red.</small>
             </div>
+            <div class="solar-field" style="grid-column:1/-1"><h3>Referencia solar de Culiacán</h3><div id="fuentes-solares" aria-live="polite">Cargando referencias documentales…</div><button type="button" class="button secondary" id="aplicar-hsp" disabled>Usar referencia de 5.8 HSP</button><small id="hsp-origen">Parámetro editable; no corresponde a irradiación del plano inclinado.</small></div>
             <div class="solar-actions">
               <button class="button" type="submit">Calcular sistema solar</button>
               <button class="button secondary" id="recalcular-solar" type="button">Actualizar desde inventario</button>
