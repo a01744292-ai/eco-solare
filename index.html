@@ -419,13 +419,13 @@
           <div class="dashboard-head"><strong>Resumen de propuesta</strong><span class="status">Vista conceptual</span></div>
           <div class="metrics">
             <div class="metric"><span>Consumo energético</span><strong id="consumo-resumen-principal">Por calcular</strong><small>kWh / semana</small></div>
-            <div class="metric"><span>Potencia fotovoltaica</span><strong>Por dimensionar</strong><small>kW</small></div>
-            <div class="metric"><span>Inversión estimada</span><strong>Por cotizar</strong><small>MXN</small></div>
-            <div class="metric"><span>Retorno estimado</span><strong>Por evaluar</strong><small>Años</small></div>
+            <div class="metric"><span>Potencia fotovoltaica</span><strong id="potencia-resumen-principal">Por dimensionar</strong><small>kWp · objetivo académico</small></div>
+            <div class="metric"><span>Inversión estimada</span><strong id="inversion-resumen-principal">Por cotizar</strong><small>MXN · cotizador</small></div>
+            <div class="metric"><span>Retorno estimado</span><strong id="retorno-resumen-principal">Por evaluar</strong><small>Años · cotizador</small></div>
           </div>
           <div class="bar-label"><span>Proceso de evaluación</span><span>Consumo → propuesta</span></div>
           <div class="bar"><span></span></div>
-          <p style="margin:16px 0 0;color:#71847d;font-size:.78rem;">Los resultados se calcularán cuando se ingresen los datos del caso de estudio. Esta página presenta la solución de manera estática.</p>
+          <p style="margin:16px 0 0;color:#71847d;font-size:.78rem;"><span id="alcance-resumen-principal">Introduce los datos del caso para calcular los indicadores.</span></p>
         </div>
       </div>
     </section>
@@ -750,6 +750,7 @@
   }
 })();
 </script>
+<script src="./js/estado.js"></script>
 <script type="module" src="./js/app.js"></script>
 <script type="module" src="./js/solar.js"></script>
 <script type="module" src="./js/componentes.js"></script>
