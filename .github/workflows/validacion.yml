@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verificar cálculos matemáticos de Etapa 05
+        run: node --test tests/etapa05-matematica.cjs
       - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
       - run: npx playwright install --with-deps ${{ matrix.browser }}
       - name: Serve candidate revision
