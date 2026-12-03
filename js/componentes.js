@@ -10,18 +10,18 @@ const fmt = x => Number.isFinite(x) ? x.toPrecision(5) : "—";
 function save() {
   const data = {};
   ids.forEach(id => data[id] = $(id).value);
-  try { localStorage.setItem(KEY,JSON.stringify(data)); }
+  try { if(!EcoState.set("components",data)) throw Error("storage"); }
   catch { $("mensaje-componentes").textContent = "No se pudieron guardar los datos en este navegador."; }
 }
 function load() {
   try {
-    const d = JSON.parse(localStorage.getItem(KEY) || "{}");
+    const d = EcoState.get().components;
     ids.forEach(id => { if (typeof d[id] === "string") $(id).value = d[id]; });
   } catch { /* valores iniciales */ }
 }
 function inventario() {
   try {
-    const d = JSON.parse(localStorage.getItem(INV) || "[]");
+    const d = EcoState.get().inventory;
     return Array.isArray(d) ? d.reduce((sum,e) => {
       const a = [e.cantidad,e.potencia,e.horas,e.dias].map(Number);
       return a.every(Number.isFinite) && a[0]>=1 && a[1]>0 && a[2]>=0 && a[2]<=24 && a[3]>=1 && a[3]<=7
@@ -31,7 +31,7 @@ function inventario() {
 }
 function demanda() {
   try {
-    const d=JSON.parse(localStorage.getItem(SOLAR)||"{}");
+    const d=EcoState.get().solar;
     const semanas=Number(d["semanas-activas"]??40), hsp=Number(d.hsp??5);
     const pr=Number(d["factor-rendimiento"]??80)/100, cobertura=Number(d.cobertura??100)/100;
     if (![semanas,hsp,pr,cobertura].every(Number.isFinite) || semanas<0 || semanas>52 || hsp<=0 || pr<=0 || pr>1 || cobertura<=0 || cobertura>1) return null;
@@ -112,7 +112,7 @@ $("form-componentes").addEventListener("submit",e=>{e.preventDefault();evaluar()
 $("limpiar-componentes").addEventListener("click",()=>{
   if (!confirm("¿Borrar las fichas y parámetros guardados de componentes?")) return;
   $("form-componentes").reset();
-  try {localStorage.removeItem(KEY);} catch {}
+  try {EcoState.set("components",{});} catch {}
   $("resultado-componentes").replaceChildren();
   $("avisos-componentes").replaceChildren();
   $("mensaje-componentes").textContent="Datos de componentes eliminados.";
