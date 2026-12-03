@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "consulted": "2026-12-03",
+  "scope": "Compatibilidad documental de familias para simulación académica. No valida configuraciones físicas, instalación ni seguridad eléctrica.",
+  "panelInverter": [
+    {
+      "panel": "EPL37024AL",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://redcomtech.com/producto/modulo-solar-370-w-24-vcc-monocristalino-celdas-grado-a-1500-v-dc-max/",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "EPL37024AL",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://redcomtech.com/producto/modulo-solar-370-w-24-vcc-monocristalino-celdas-grado-a-1500-v-dc-max/",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "EPL37024AL",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://redcomtech.com/producto/modulo-solar-370-w-24-vcc-monocristalino-celdas-grado-a-1500-v-dc-max/",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR754HVH475M",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-54hvh-475-490",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR754HVH475M",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-54hvh-475-490",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "LR754HVH475M",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-54hvh-475-490",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "ETN760TBHGL480W",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.tmsmx.com/panel-solar-de-480-w/",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "ETN760TBHGL480W",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.tmsmx.com/panel-solar-de-480-w/",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "ETN760TBHGL480W",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.tmsmx.com/panel-solar-de-480-w/",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR760HVHL540M",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.longi.com/mx/products/modules/hi-mo-x10-guardian-light-design/",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR760HVHL540M",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.longi.com/mx/products/modules/hi-mo-x10-guardian-light-design/",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "LR760HVHL540M",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.longi.com/mx/products/modules/hi-mo-x10-guardian-light-design/",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR772HVH645M",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR772HVH645M",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "LR772HVH645M",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "LP182*210M66QNB650W",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.leaptonpv.com/products/solarmodule/index.html",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "LP182*210M66QNB650W",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.leaptonpv.com/products/solarmodule/index.html",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "LP182*210M66QNB650W",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.leaptonpv.com/products/solarmodule/index.html",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR772HVH650M",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "LR772HVH650M",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "LR772HVH650M",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-72hvh-635-650",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "ETN866TBH715GL",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://solar.chus.com.mx/solar/tienda/modulo-solar-bifacial-715-w-48-50-v-cc-132-celdas-topcon-eficiencia-23-14-resist-chus-enr-255861",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "ETN866TBH715GL",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://solar.chus.com.mx/solar/tienda/modulo-solar-bifacial-715-w-48-50-v-cc-132-celdas-topcon-eficiencia-23-14-resist-chus-enr-255861",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "ETN866TBH715GL",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://solar.chus.com.mx/solar/tienda/modulo-solar-bifacial-715-w-48-50-v-cc-132-celdas-topcon-eficiencia-23-14-resist-chus-enr-255861",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    },
+    {
+      "panel": "LP210*210M66NB730W",
+      "inverter": "MIN6000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.leaptonpv.com/products/solarmodule/210210/index.html",
+        "https://latam.growatt.com/products/min-2500-6000tl-x2"
+      ]
+    },
+    {
+      "panel": "LP210*210M66NB730W",
+      "inverter": "MIN7600TLXHUS",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.leaptonpv.com/products/solarmodule/210210/index.html",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ]
+    },
+    {
+      "panel": "LP210*210M66NB730W",
+      "inverter": "MIN10000TLX2",
+      "status": "insufficient-information",
+      "reason": "Identificación comercial disponible; no se ha validado una configuración específica.",
+      "sources": [
+        "https://www.leaptonpv.com/products/solarmodule/210210/index.html",
+        "https://latam.growatt.com/products/min-7000-10000tl-x2"
+      ]
+    }
+  ],
+  "storage": [
+    {
+      "models": [
+        "MIN7600TLXHUS",
+        "APX5.0PB1US"
+      ],
+      "status": "family-documented",
+      "sources": [
+        "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf",
+        "https://us.growatt.com/upload/file/MIN_3000-7600TL-XH-US_Datasheet_EN_202401.pdf"
+      ],
+      "reason": "El fabricante documenta la asociación entre familias MIN TL-XH-US y APX; no certifica una configuración específica."
+    },
+    {
+      "models": [
+        "APX55042P0US",
+        "APX5.0PB1US"
+      ],
+      "status": "family-documented",
+      "sources": [
+        "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf"
+      ],
+      "reason": "Modelos identificados expresamente en la misma familia."
+    },
+    {
+      "models": [
+        "MIN6000TLX2",
+        "APX5.0PB1US"
+      ],
+      "status": "insufficient-information",
+      "sources": [
+        "https://latam.growatt.com/products/min-2500-6000tl-x2",
+        "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf"
+      ],
+      "reason": "No se encontró declaración de compatibilidad directa."
+    },
+    {
+      "models": [
+        "MIN10000TLX2",
+        "APX5.0PB1US"
+      ],
+      "status": "insufficient-information",
+      "sources": [
+        "https://latam.growatt.com/products/min-7000-10000tl-x2",
+        "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf"
+      ],
+      "reason": "No se encontró declaración de compatibilidad directa."
+    },
+    {
+      "models": [
+        "SYN200XHUS1",
+        "MIN7600TLXHUS"
+      ],
+      "status": "insufficient-information",
+      "sources": [
+        "https://us.growatt.com/products/syn-200-xh-us"
+      ],
+      "reason": "Variante exacta del SKU pendiente."
+    },
+    {
+      "models": [
+        "APXBATTERYBASE",
+        "APX5.0PB1US"
+      ],
+      "status": "insufficient-information",
+      "sources": [
+        "https://us.growatt.com/upload/file/APX_HV_Battery_System_US_User_Manual_EN_202411.pdf"
+      ],
+      "reason": "Equivalencia exacta del SKU pendiente."
+    }
+  ],
+  "accessories": {
+    "status": "pending",
+    "note": "No se ha confirmado el inventario completo de accesorios ni equivalencia de APXBATTERYCABLE. No se permite declarar una propuesta completa."
+  }
+}
