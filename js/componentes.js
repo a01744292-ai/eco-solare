@@ -14,6 +14,9 @@ function save() {
   catch { $("mensaje-componentes").textContent = "No se pudieron guardar los datos en este navegador."; }
 }
 function load() {
+  $("form-componentes").reset();
+  $("resultado-componentes").replaceChildren();
+  $("avisos-componentes").replaceChildren();
   try {
     const d = EcoState.get().components;
     ids.forEach(id => { if (typeof d[id] === "string") $(id).value = d[id]; });
@@ -117,4 +120,5 @@ $("limpiar-componentes").addEventListener("click",()=>{
   $("avisos-componentes").replaceChildren();
   $("mensaje-componentes").textContent="Datos de componentes eliminados.";
 });
+document.addEventListener("eco-solare-escenario-cambiado",load);
 load();
