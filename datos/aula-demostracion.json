@@ -1,0 +1,36 @@
+{
+  "id": "aula-demo",
+  "nombre": "Aula académica hipotética",
+  "tipo": "hipotético",
+  "inventory": [
+    {
+      "nombre": "Luminarias LED",
+      "cantidad": 12,
+      "potencia": 40,
+      "horas": 8,
+      "dias": 5
+    },
+    {
+      "nombre": "Aire acondicionado",
+      "cantidad": 2,
+      "potencia": 1800,
+      "horas": 6,
+      "dias": 5
+    },
+    {
+      "nombre": "Proyector",
+      "cantidad": 1,
+      "potencia": 300,
+      "horas": 4,
+      "dias": 5
+    }
+  ],
+  "solar": {
+    "semanas-activas": 40,
+    "hsp": 5.8,
+    "factor-rendimiento": 80,
+    "potencia-panel": 550,
+    "cobertura": 100
+  },
+  "note": "Datos de equipos, calendario y rendimiento hipotéticos; HSP redondeadas de referencia horizontal municipal, no medición del aula."
+}
