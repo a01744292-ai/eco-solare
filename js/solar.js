@@ -7,7 +7,7 @@ const numero = id => Number($(id).value);
 const fmt = n => Number.isFinite(n) ? n.toPrecision(5) : "—";
 function cargarInventario() {
   try {
-    const datos = JSON.parse(localStorage.getItem(INVENTARIO) || "[]");
+    const datos = EcoState.get().inventory;
     return Array.isArray(datos) ? datos : [];
   } catch { return []; }
 }
@@ -20,7 +20,7 @@ function consumoSemanal() {
 }
 function leerAjustes() {
   try {
-    const datos = JSON.parse(localStorage.getItem(AJUSTES) || "{}");
+    const datos = EcoState.get().solar;
     campos.forEach(id => {
       if (Number.isFinite(datos[id])) $(id).value = datos[id];
     });
@@ -30,7 +30,7 @@ function guardarAjustes() {
   try {
     const datos = {};
     campos.forEach(id => datos[id] = numero(id));
-    localStorage.setItem(AJUSTES, JSON.stringify(datos));
+    if(!EcoState.set("solar",datos)) throw Error("storage");
   } catch { $("mensaje-solar").textContent = "No se pudieron guardar los parámetros en este navegador."; }
 }
 function resultadoLinea(contenedor, titulo, valor) {
@@ -59,13 +59,14 @@ function calcular() {
     return;
   }
   guardarAjustes();
+  EcoState.summary();
   const anual = semanal * semanas;
   const diarioPromedio = anual / 365;
   const objetivo = anual * cobertura;
   const potenciaKWp = objetivo / (365 * hsp * pr);
   const cantidadPaneles = Math.ceil(potenciaKWp*1000/panel);
   const potenciaInstaladaKWp = cantidadPaneles*panel/1000;
-  const generacionAnual = potenciaInstaladaKWp*hsp*pr*365;
+  const generacionAnual = EcoState.generation(potenciaInstaladaKWp);
   const excedenteTeorico = Math.max(0, generacionAnual - anual);
   resultadoLinea(salida, "Consumo semanal en actividad", fmt(semanal) + " kWh");
   resultadoLinea(salida, "Consumo anual del aula", fmt(anual) + " kWh/año");
@@ -87,7 +88,7 @@ function calcular() {
 }
 $("form-solar").addEventListener("submit", e => { e.preventDefault(); calcular(); });
 $("recalcular-solar").addEventListener("click", calcular);
-window.addEventListener("storage", e => { if (e.key === INVENTARIO) calcular(); });
+window.addEventListener("storage", e => { if (e.key === EcoState.KEY) { leerAjustes(); calcular(); } });
 document.addEventListener("eco-solare-inventario-actualizado", calcular);
 leerAjustes();
 calcular();
