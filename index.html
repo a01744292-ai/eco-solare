@@ -600,21 +600,22 @@
 <p id="catalogo-estado" role="status">Cargando catálogo…</p>
 <div id="catalogo-ficha" class="solar-results" aria-live="polite"></div>
 </details>
-<details open id="simulacion-teorica">
+<div id="simulacion-teorica" style="margin:24px 0;min-width:0">
 <h3>Modelos académicos de electricidad y energía</h3>
 <p>En circuitos ideales, los elementos en serie comparten corriente y los elementos en paralelo comparten diferencia de potencial. Representación conceptual, sin diseño de conexiones reales.</p>
 <svg viewBox="0 0 320 105" width="100%" style="max-width:400px" role="img" aria-label="Serie: elementos consecutivos. Paralelo: ramas separadas entre dos nodos.">
 <g fill="none" stroke="currentColor" stroke-width="2"><path d="M10 30H25M65 30H85M125 30H145"/><rect x="25" y="20" width="40" height="20"/><rect x="85" y="20" width="40" height="20"/><path d="M175 50H190V15H220M260 15H290V85H260M220 85H190V50M290 50H310"/><rect x="220" y="5" width="40" height="20"/><rect x="220" y="75" width="40" height="20"/></g><g fill="currentColor" font-size="12"><text x="55" y="65">Serie</text><text x="210" y="54">Paralelo</text></g></svg>
-<form id="modelo-academico" class="solar-form">
-<p>Magnitudes hipotéticas independientes de los productos comerciales. Balance ideal: P = VI, E = Pt; autonomía ideal = energía / potencia media. No incluye pérdidas, límites ni condiciones reales.</p>
+<form id="modelo-academico" class="solar-form" style="min-width:0">
+<p style="grid-column:1/-1">Magnitudes hipotéticas independientes de los productos comerciales. Balance ideal: P = VI, E = Pt; autonomía ideal = energía / potencia media. No incluye pérdidas, límites ni condiciones reales.</p>
 <div class="solar-field"><label for="teoria-v">Voltaje hipotético (V)</label><input id="teoria-v" type="number" min="0" max="12" step="any" value="3" required></div>
 <div class="solar-field"><label for="teoria-i">Corriente hipotética (A)</label><input id="teoria-i" type="number" min="0" max="1" step="any" value="0.1" required></div>
 <div class="solar-field"><label for="teoria-t">Tiempo (h)</label><input id="teoria-t" type="number" min="0" step="any" value="2" required></div>
-<div class="solar-field"><label for="teoria-energia">Energía hipotética (kWh)</label><input id="teoria-energia" type="number" min="0" step="any" value="2" required></div>
+<h3 style="grid-column:1/-1">Almacenamiento energético ideal</h3>
+<div class="solar-field"><label for="teoria-energia">Capacidad energética hipotética de batería (kWh)</label><input id="teoria-energia" type="number" min="0" step="any" value="2" required></div>
 <div class="solar-field"><label for="teoria-carga">Potencia media hipotética (kW)</label><input id="teoria-carga" type="number" min="0.001" step="any" value="0.5" required></div>
-<button class="button" type="submit">Calcular balance ideal</button>
+<div class="solar-actions" style="grid-column:1/-1"><button class="button" type="submit">Calcular balance ideal</button></div>
 </form><p id="teoria-resultados" aria-live="polite">Información insuficiente: ejecuta el cálculo académico.</p>
-</details>
+</div>
 <form id="form-componentes" class="solar-form">
         <div class="solar-field"><label for="panel-modelo">Modelo comercial del panel</label><input id="panel-modelo" type="text"  placeholder="Ej. fabricante y referencia" required></div>
         <div class="solar-field"><label for="panel-ficha">URL de la ficha técnica del panel</label><input id="panel-ficha" type="url"  placeholder="https://..." required></div>
