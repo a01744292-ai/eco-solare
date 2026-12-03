@@ -1,0 +1,54 @@
+{
+  "consultado": "2026-12-02",
+  "nota": "Referencia documental, no selección para instalación. Precio desconocido no equivale a cero.",
+  "registros": [
+    {
+      "id": "longi475",
+      "tipo": "panel",
+      "modelo": "LONGi LR7-54HVH-475M",
+      "magnitud": "Potencia nominal",
+      "valor": 475,
+      "unidad": "Wp",
+      "region": "Ficha europea; variante local no confirmada",
+      "fuente": "https://wf-eu.longi.com/es/longi-solar-panels-datasheets/lr7-54hvh-475-490",
+      "precio": null,
+      "moneda": null,
+      "iva": null,
+      "fechaPrecio": null,
+      "proveedor": null,
+      "disponibilidad": "No verificada"
+    },
+    {
+      "id": "fronius5",
+      "tipo": "inversor",
+      "modelo": "Fronius Primo GEN24 5.0 208-240",
+      "magnitud": "Potencia nominal de referencia",
+      "valor": 5,
+      "unidad": "kW",
+      "region": "México",
+      "fuente": "https://www.fronius.com/es-mx/mexico/energia-solar/instaladores-y-socios/datos-tecnicos/todos-los-productos/inversor/fronius-primo-gen24/primo-gen24-5-0-208-240",
+      "precio": null,
+      "moneda": null,
+      "iva": null,
+      "fechaPrecio": null,
+      "proveedor": null,
+      "disponibilidad": "No verificada"
+    },
+    {
+      "id": "enphase5",
+      "tipo": "bateria",
+      "modelo": "Enphase IQ Battery 5P",
+      "magnitud": "Capacidad energética",
+      "valor": 5,
+      "unidad": "kWh",
+      "region": "México",
+      "fuente": "https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-launches-iq-battery-5p-mexico/",
+      "precio": null,
+      "moneda": null,
+      "iva": null,
+      "fechaPrecio": null,
+      "proveedor": null,
+      "disponibilidad": "No verificada"
+    }
+  ]
+}
