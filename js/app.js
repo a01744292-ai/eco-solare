@@ -1,5 +1,7 @@
 import { calcularPotencia, calcularEnergia, calcularEnergiaSemanal } from "./consumo.js";
 
+import { AULA, SEMANAS } from "./aula-referencia.js";
+
 const CLAVE = "eco-solare-inventario-v1";
 const $ = (id) => document.getElementById(id);
 const formulario = $("form-consumo");
@@ -35,7 +37,9 @@ function guardar() {
 }
 function cargar() {
   try {
-    const datos = JSON.parse(localStorage.getItem(CLAVE) || "[]");
+    const raw = localStorage.getItem(CLAVE);
+    if (raw === null) { equipos = AULA.map(e => ({...e})); guardar(); return; }
+    const datos = JSON.parse(raw);
     equipos = Array.isArray(datos) ? datos.filter(validarEquipo) : [];
   } catch {
     equipos = [];
@@ -91,7 +95,8 @@ function actualizar() {
     totalSemanal += c.semanal;
     consumos.push({ nombre: e.nombre, semanal: c.semanal });
     const fila = document.createElement("tr");
-    celda(fila, e.nombre);
+    const nombreCelda = celda(fila, e.nombre);
+    if(e.ficha){const a=document.createElement("a");a.href=e.ficha;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Ficha técnica";nombreCelda.append(document.createElement("br"),a);}
     celda(fila, formato(c.potencia) + " W");
     celda(fila, formato(c.diaria));
     celda(fila, formato(c.semanal));
@@ -111,7 +116,8 @@ function actualizar() {
   });
 
   const promedioDiario = totalSemanal / 7;
-  const mensual = totalSemanal * 365 / (7 * 12);
+  const anual = totalSemanal * SEMANAS;
+  const mensual = anual / 12;
   resultado.replaceChildren();
   const titulo = document.createElement("h3");
   titulo.textContent = "Resumen del inventario";
@@ -121,14 +127,16 @@ function actualizar() {
     ["Energía de un día de operación", totalDiaria, " kWh"],
     ["Energía semanal", totalSemanal, " kWh"],
     ["Promedio diario semanal", promedioDiario, " kWh/día"],
-    ["Estimación mensual promedio", mensual, " kWh/mes"]
+    ["Estimación mensual promedio", mensual, " kWh/mes"],
+    ["Energía anual (40 semanas de referencia)", anual, " kWh/año"],
+    ["Costo mensual de referencia (MXN)", mensual*3.98, " – "+formato(mensual*4.067)]
   ].forEach(([nombre, valor, unidad]) => {
     const p = document.createElement("p");
     p.textContent = nombre + ": " + formato(valor) + unidad;
     resultado.appendChild(p);
   });
   const nota = document.createElement("small");
-  nota.textContent = "Estimación mensual = consumo semanal × 365 ÷ (7 × 12). Supone el mismo patrón semanal durante todo el año; no considera vacaciones ni cambios estacionales.";
+  nota.textContent = "Escenario académico formulado, no medido. Mes promedio = consumo semanal × 40 semanas ÷ 12. Costos con intervalo de referencia 3.98–4.067 MXN/kWh; no incluyen cargos fijos.";
   resultado.appendChild(nota);
 
   consumos.sort((a, b) => b.semanal - a.semanal);
@@ -180,7 +188,7 @@ formulario.addEventListener("submit", (evento) => {
     mensaje.textContent = "Revisa los datos: cantidad y días enteros, potencia positiva, horas entre 0 y 24.";
     return;
   }
-  if (indiceEdicion >= 0) equipos[indiceEdicion] = e;
+  if (indiceEdicion >= 0) { const anterior=equipos[indiceEdicion]; equipos[indiceEdicion] = anterior.nombre===e.nombre && anterior.potencia===e.potencia ? {...anterior,...e} : e; }
   else equipos.push(e);
   const guardado = guardar();
   actualizar();
@@ -215,5 +223,6 @@ botonExportar.addEventListener("click", () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
   mensaje.textContent = "Inventario exportado a CSV.";
 });
+const restaurar = document.createElement("button");restaurar.type="button";restaurar.id="restaurar-aula";restaurar.textContent="Restaurar aula de referencia";botonBorrar.after(restaurar);restaurar.addEventListener("click",()=>{if(!confirm("¿Sustituir inventario por escenario académico de referencia?"))return;equipos=AULA.map(e=>({...e}));cancelarEdicion();guardar();actualizar();});
 cargar();
 actualizar();
