@@ -22,3 +22,12 @@ Alcance: descripción académica y trazabilidad, no selección eléctrica ni cer
 | APXBATTERYBASE | manufacturer-family | Referencia previa conservada; no reabierta en esta intervención. | Base incluida en dimensiones de sistema; equivalencia SKU y contenido comercial sin verificar. |
 
 Los campos nulos permanecen desconocidos, salvo aquellos marcados no aplicables. No se certifican las 27 combinaciones. Pendientes: revisión de las referencias exactas no corroboradas y enlaces comerciales. Fuente estructurada: facturacion/catalogo-syscom-2026-12-03.json.
+
+## Revisión complementaria de identidad — 2026-12-04
+- LEAPTON 650: fabricante identifica familia LP182x210-M-66Q-NB 650–670 W (https://www.leaptonpv.com/products/solarmodule/index.html). No sustituir por familia sin Q.
+- LEAPTON 730: familia de potencia identificada en https://leapton.eu/en/produse/lp210-210-m-66-nb; discrepancias de dimensiones y ficha exacta permanecen pendientes.
+- ELITE 480: directorio de familia incluye variante ET-N760TBH480GL (https://es.enfsolar.com/pv/panel-datasheet/crystalline/65497); no resuelve por sí solo la equivalencia exacta.
+- ELITE 715: referencias comerciales de modelo exacto confirman identificación; discrepancia de eficiencia registrada no resuelta.
+- MIN10000TLX2: portal oficial https://latam.growatt.com/products/min-7000-10000tl-x2 lista revisión de junio 2026. No se reemplazan datos de 2024 sin contraste de revisión aplicable.
+- SYN200XHUS1: identidad comercial corroborada en resultados indexados, variante del fabricante sigue sin confirmar.
+No se verificó la totalidad de enlaces comerciales ni se extrajeron datos técnicos faltantes. Se mantiene B04 parcial y la prohibición de clasificar una configuración como eléctricamente validada.
