@@ -1,3 +1,6 @@
+# Etapa 03 — Continuidad histórica (cerrada)
+El 2026-12-04 se formalizó el cierre académico. Véase [acta vigente](etapa-03-cierre.md) y [plan maestro](plan-maestro.md). El texto siguiente conserva el estado histórico previo a la aceptación del usuario y no representa pendientes actuales.
+
 # Etapa 03 — Continuidad y aceptación pendiente
 
 ## Alcance académico revisado
