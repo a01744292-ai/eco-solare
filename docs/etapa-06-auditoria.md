@@ -1,0 +1,4 @@
+# Auditoría Etapa 06 — 2026-12-04
+Base df2c9ed: ejecución 47420450803, 119/122. 32 unitarias aprobadas; 29/30 en cada navegador. Las seis pruebas UX pasan en los tres navegadores; verifican siete anchos, claro/oscuro, foco y etiquetas, movimiento reducido, catálogo y alternancia 2D/3D. Fallo común: selector ambiguo #finance-stage05 summary por nuevo desplegable de ayuda. Se restringe al desplegable de configuración sin reducir aserciones.
+Se recuperan avances de develop/te1020-final, conservando catálogo, inventario y motores. CSS compartido y presentación de proyección mediante tarjetas y gráfica a partir de v.rows; no se alteran fórmulas. Se mantiene invalidación y ecoReportData().
+Artefacto Chromium de la ejecución anterior: 15888245575. La inspección visual completa, contraste WCAG y lector de pantalla no se certifican por existencia de capturas. Google Fonts continúa opcional con fallback.

@@ -15,3 +15,5 @@ h1,h2,h3,h4,button{font-family:var(--eco-heading)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(max-width:420px){.eco-finance-grid{grid-template-columns:1fr 1fr}.eco-finance-metric{padding:9px}.eco-finance-metric strong{font-size:1rem}}
 @media print{:root{color-scheme:light;--eco-focus:#087f91}.eco-help,.eco-screen-only{display:none!important}}
+
+.eco-flow-chart{margin:16px 0;color:inherit}.eco-flow-chart svg{display:block;width:100%;height:auto;max-height:280px}.eco-flow-chart figcaption{font-weight:700;margin-bottom:8px}.eco-flow-chart table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.eco-flow-chart th,.eco-flow-chart td{padding:8px;text-align:right;border-bottom:1px solid var(--line,#d6e4dc)}.eco-flow-chart th:first-child,.eco-flow-chart td:first-child{text-align:left}.eco-flow-chart summary{cursor:pointer}.eco-finance-metric{border-color:var(--line,#d6e4dc)}

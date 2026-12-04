@@ -14,7 +14,7 @@ test('proyección recuperada: costo declarado, resultados y caducidad del report
  await open(page);await page.locator('#otherFixed').locator('xpath=ancestor::details[1]').locator(':scope > summary').click();await page.locator('#otherFixed').fill('1000');
  await page.locator('#savings > details > summary').click();await page.locator('#cons').fill('100');await page.locator('#customTariff').fill('4');
  await expect.poll(()=>page.evaluate(()=>window.ecoQuoteSnapshot?.savings?.tariffLow)).toBe(4);
- await page.locator('#finance-stage05 summary').click();await page.locator('#fin-run').click();await expect(page.locator('#fin-results')).toContainText('VAN:');
+ await page.locator('#finance-stage05 details.optional > summary').click();await page.locator('#fin-run').click();await expect(page.locator('#fin-results')).toContainText('VAN:');
  const data=await page.evaluate(()=>window.ecoReportData());expect(data.financialProjection.valid).toBe(true);expect(data.financialProjection.inputs.cost).toBe(data.quote.scenarioTotalMXN);expect(data.financialProjection.referenceBudgetIncluded).toBe(false);
  await page.locator('#fin-years').fill('12');expect(await page.evaluate(()=>window.ecoReportData().financialProjection)).toBeNull();
  await page.locator('#fin-run').click();await expect(page.locator('#fin-results')).toContainText('VAN:');await page.locator('#customTariff').fill('');await expect.poll(()=>page.evaluate(()=>window.ecoReportData().financialProjection)).toBeNull();

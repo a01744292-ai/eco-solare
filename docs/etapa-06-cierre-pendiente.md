@@ -1,0 +1,5 @@
+# Etapa 06 — aceptación pendiente
+B06-01 reconciliación implementada; B06-02 sistema visual compartido implementado, revisión visual pendiente; B06-03 pruebas responsive aprobadas en df2c9ed; B06-04 foco/etiquetas/movimiento probados, contraste y teclado completos pendientes; B06-05 tarjetas y gráfica financiera implementadas, regresión pendiente; B06-06 guía identidad-reporte.md creada; B06-07 validación final pendiente.
+## 18 criterios
+1 nombre, 2 logos, 3 paleta, 4 fuentes: implementados; 5 consistencia: pendiente revisión visual; 6 formularios: parcial; 7 navegación: parcial; 8 móvil: pruebas responsive previas aprobadas; 9 temas: pruebas previas aprobadas; 10 animación: conservada, movimiento reducido probado; 11 aula: validada en etapa 03; 12 catálogo: conteo dinámico probado; 13 finanzas: nueva visualización pendiente de validación; 14 accesibilidad: parcial; 15 conservación: regresión pendiente; 16 recursos PDF: documentados; 17 pruebas: pendiente nueva suite y revisión visual; 18 publicación: pendiente confirmar commit final.
+No cerrar hasta validar cambios y registrar limitaciones. PDF definitivo y validación integral corresponden a etapas 07 y 08.
