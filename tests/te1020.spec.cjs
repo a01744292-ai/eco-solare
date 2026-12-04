@@ -2,8 +2,11 @@ const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const base=process.env.ECO_URL||'https://a01744292-ai.github.io/eco-solare/';
 async function open(page,path=''){
-  const response=await page.goto(new URL(path,base).href,{waitUntil:'domcontentloaded'});
-  expect(response.status()).toBe(200);
+  const target=new URL(path,base);
+  const response=await page.goto(target.href,{waitUntil:"domcontentloaded"});
+  // 304 is legitimate revalidation of an existing cached response; still require the loaded application.
+  expect([200,304]).toContain(response.status());
+  await expect(page.locator("h1").first()).toBeAttached();
   if(!path || path.startsWith('#')) await finishIntro(page);
 }
 async function finishIntro(page){
