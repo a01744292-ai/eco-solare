@@ -5,3 +5,5 @@ B06-01 reconciliación implementada; B06-02 sistema visual compartido implementa
 No cerrar hasta validar cambios y registrar limitaciones. PDF definitivo y validación integral corresponden a etapas 07 y 08.
 
 2026-12-04: B06-01/03/06 respaldados por 137 pruebas y acta etapa 07; B06-02 revisión conjunta de 12 capturas, B06-04/05 mejoras y pruebas nuevas pendientes de resultado; B06-07 pendiente aceptación del commit funcional nuevo. No alterar plan maestro hasta resultados.
+
+Corrección final: contraste financiero explícito, esquema de color y estabilización de capturas, ejes SVG compactos. Nueva meta 149. B06-02 inspección pendiente; B06-04/05 correcciones implementadas, validación pendiente; B06-07 pendiente. No cierre sin evidencia nueva.

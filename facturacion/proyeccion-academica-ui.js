@@ -27,14 +27,14 @@ function renderProjection(v,args){
  for(const [label,value] of metrics){const card=document.createElement("div");card.className="eco-finance-metric";const title=document.createElement("span");title.textContent=label+":";const strong=document.createElement("strong");strong.textContent=value;card.append(title,strong);grid.append(card);}
  const figure=document.createElement("figure");figure.className="eco-flow-chart";
  const caption=document.createElement("figcaption");caption.textContent="Evolución del saldo acumulado (MXN)";
- const ns="http://www.w3.org/2000/svg";const svg=document.createElementNS(ns,"svg");svg.setAttribute("viewBox","0 0 640 240");svg.setAttribute("role","img");svg.setAttribute("aria-label","Saldo acumulado por año. Valores exactos en la tabla siguiente.");
+ const ns="http://www.w3.org/2000/svg";const svg=document.createElementNS(ns,"svg");svg.setAttribute("viewBox","0 0 320 200");svg.setAttribute("role","img");svg.setAttribute("aria-label","Saldo acumulado por año. Valores exactos en la tabla siguiente.");
  const data=[{y:0,cum:-args.cost},...v.rows];const min=Math.min(0,...data.map(r=>r.cum)),max=Math.max(0,...data.map(r=>r.cum)),span=max-min||1;
- const x=i=>56+i*564/(data.length-1),y=value=>16+(max-value)*184/span;
+ const x=i=>66+i*238/(data.length-1),y=value=>18+(max-value)*143/span;
  function el(tag,attrs,text){const n=document.createElementNS(ns,tag);for(const [k,val] of Object.entries(attrs))n.setAttribute(k,String(val));if(text!==undefined)n.textContent=text;svg.append(n);return n;}
- el("line",{x1:56,y1:y(0),x2:620,y2:y(0),stroke:"currentColor","stroke-dasharray":"5 4"});
- el("polyline",{points:data.map((r,i)=>x(i)+","+y(r.cum)).join(" "),fill:"none",stroke:"var(--eco-focus)","stroke-width":3,"stroke-linejoin":"round"});
- el("text",{x:56,y:230,fill:"currentColor","font-size":13},"Año 0");el("text",{x:620,y:230,fill:"currentColor","font-size":13,"text-anchor":"end"},"Año "+args.years);
- for(const value of [...new Set([min,0,max])])el("text",{x:49,y:Math.max(14,Math.min(210,y(value)+4)),fill:"currentColor","font-size":10,"text-anchor":"end"},new Intl.NumberFormat("es-MX",{notation:"compact",maximumFractionDigits:1}).format(value));
+ el("line",{x1:66,y1:y(0),x2:304,y2:y(0),stroke:"currentColor","stroke-dasharray":"5 4"});
+ el("polyline",{points:data.map((r,i)=>x(i)+","+y(r.cum)).join(" "),fill:"none",stroke:"var(--eco-focus)","stroke-width":2,"vector-effect":"non-scaling-stroke","stroke-linejoin":"round"});
+ el("text",{x:66,y:190,fill:"currentColor","font-size":15},"Año 0");el("text",{x:304,y:190,fill:"currentColor","font-size":15,"text-anchor":"end"},"Año "+args.years);
+ const ticks=[min,max];if(min<0&&max>0&&Math.abs(y(0)-y(min))>=20&&Math.abs(y(0)-y(max))>=20)ticks.push(0);for(const value of [...new Set(ticks)])el("text",{x:60,y:y(value)+4,fill:"currentColor","font-size":15,"text-anchor":"end"},new Intl.NumberFormat("es-MX",{notation:"compact",maximumFractionDigits:1}).format(value));
  const details=document.createElement("details"),summary=document.createElement("summary");summary.textContent="Consultar flujos anuales y saldo acumulado";details.append(summary);
  const wrap=document.createElement("div");wrap.className="eco-table-scroll";wrap.tabIndex=0;wrap.setAttribute("role","region");wrap.setAttribute("aria-label","Tabla desplazable de flujos financieros");const table=document.createElement("table");const head=table.createTHead().insertRow();for(const label of ["Año","Flujo neto (MXN)","Saldo acumulado (MXN)"]){const th=document.createElement("th");th.scope="col";th.textContent=label;head.append(th);}
  const tbody=table.createTBody();for(const r of v.rows){const row=tbody.insertRow();for(const value of [r.y,money(r.flow),money(r.cum)])row.insertCell().textContent=value;}wrap.append(table);details.append(wrap);figure.append(caption,svg,details);

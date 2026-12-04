@@ -21,3 +21,5 @@ QA07-A/B/C: 3 escenarios adicionales por navegador; objetivo 137 = 32 unitarias 
 Resultado final etapa 07: 137/137 en 47425434129; SHA 57f56af; artefacto Chromium 15891795303, PDF QA de seis páginas inspeccionado. Ver docs/etapa-07-cierre.md.
 
 Etapa 06 aceptación: tres pruebas UX06 adicionales por navegador; meta 146 (32 + 38×3), evidencia JSON contraste sólido y capturas financieras móvil claro/oscuro. Gradientes se registran como no medidos. No equivale a conformidad WCAG completa.
+
+Correcciones finales UX06: 149 ejecuciones esperadas (32 + 39×3). Regresión de contraste de 5 etiquetas y 5 campos, temas iniciales y cambios; evidencia JSON con colores y relación. Prueba financiera ampliada a 320/360/390/1440 y capturas 390/1440 claro/oscuro; mínimo 9 px de etiqueta SVG computada a escala. No certifica WCAG completa.
