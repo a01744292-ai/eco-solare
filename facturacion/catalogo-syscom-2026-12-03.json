@@ -49,6 +49,41 @@
         "consulted": "2026-12-03",
         "notes": "Coeficientes térmicos no corroborados; fuente secundaria.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 370,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            1856,
+            880,
+            30
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 16.5,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 22.65,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -94,6 +129,41 @@
         "consulted": "2026-12-03",
         "notes": "Datos nominales de referencia académica.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 475,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            1800,
+            1134,
+            30
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 21.6,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 23.3,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -139,6 +209,41 @@
         "consulted": "2026-12-03",
         "notes": "Error tipográfico en identificador de 480 W; cotejar PDF original.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 480,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            1908,
+            1134,
+            30
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 27,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 22.2,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -184,6 +289,41 @@
         "consulted": "2026-12-03",
         "notes": "Ficha marcada Preliminary, página 2; peso ±3%.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 540,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            1990,
+            1134,
+            30
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 16.3,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 23.9,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -229,6 +369,41 @@
         "consulted": "2026-12-03",
         "notes": "Datos nominales de referencia académica.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 645,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            2382,
+            1134,
+            30
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 28.5,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 23.9,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -267,6 +442,37 @@
         "consulted": "2026-12-03",
         "notes": "Fabricante identifica familia 650–670 W; ficha exacta pendiente.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 650,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "weightKg": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "efficiencyPct": {
+          "value": 24.06,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -312,6 +518,41 @@
         "consulted": "2026-12-03",
         "notes": "Estado comercial residual no verificado.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 650,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            2382,
+            1134,
+            30
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 28.5,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 24.1,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -357,6 +598,41 @@
         "consulted": "2026-12-03",
         "notes": "Página 2 cotejada visualmente; eficiencia comercial 23.14% discrepante. Tabla NOCT presenta anomalía; no usar.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 715,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            2384,
+            1303,
+            33
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 37.5,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 23,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -401,6 +677,41 @@
         "consulted": "2026-12-03",
         "notes": "Dimensiones y coeficientes discrepantes con SILYMX; ficha original pendiente.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 730,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            2384,
+            1303,
+            33
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 37.5,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -445,6 +756,41 @@
         "consulted": "2026-12-03",
         "notes": "Página 2 cotejada visualmente; variante MX.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 6000,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            375,
+            350,
+            158
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 10.8,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 98.4,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -483,6 +829,37 @@
         "consulted": "2026-12-03",
         "notes": "Potencia nominal a condición AC de ficha; variante US; captura PDF no disponible.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 7600,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "weightKg": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "efficiencyPct": {
+          "value": 98.4,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -527,6 +904,41 @@
         "consulted": "2026-12-03",
         "notes": "Página 2 cotejada visualmente; revisión 2024, existe revisión 2026 pendiente de contraste.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": 10000,
+          "status": "recorded-reference"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            425,
+            387,
+            180
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 20,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": 98.1,
+          "status": "recorded-reference"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -572,6 +984,41 @@
         "consulted": "2026-12-03",
         "notes": "Página 2 cotejada visualmente; DoD y garantía corresponden al sistema, no a módulo aislado.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": 5,
+          "status": "recorded-reference"
+        },
+        "dimensionsMm": {
+          "value": [
+            690,
+            185,
+            295
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 50,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -614,6 +1061,41 @@
         "consulted": "2026-12-03",
         "notes": "Página 2 cotejada visualmente.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": [
+            690,
+            185,
+            295
+          ],
+          "status": "recorded-reference"
+        },
+        "weightKg": {
+          "value": 16,
+          "status": "recorded-reference"
+        },
+        "efficiencyPct": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -650,6 +1132,37 @@
         "consulted": "2026-12-03",
         "notes": "Manual enumera variantes -10, -11A, -12A, -13A; equivalencia SKU sin verificar.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "weightKg": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "efficiencyPct": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "electricalVerified": false
       }
     },
     {
@@ -686,7 +1199,43 @@
         "consulted": "2026-12-03",
         "notes": "Base incluida en dimensiones de sistema; equivalencia SKU y contenido comercial sin verificar.",
         "scope": "Datos descriptivos para inventario y estimación académica; no habilitan selección eléctrica ni instalación."
+      },
+      "characterization": {
+        "powerW": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "voltageV": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "currentA": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "energyKWh": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "dimensionsMm": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "weightKg": {
+          "value": null,
+          "status": "not-recorded"
+        },
+        "efficiencyPct": {
+          "value": null,
+          "status": "not-applicable"
+        },
+        "electricalVerified": false
       }
     }
-  ]
+  ],
+  "scopeAcademic": {
+    "updated": "2026-12-04",
+    "commercialCheck": "Cotejados los 16 modelos, identificadores y costos contra el CSV del usuario del 3 de diciembre. Precio unitario aún supuesto.",
+    "documentaryCheck": "Caracterización descriptiva; certificación de configuración física fuera de alcance. La evidencia técnica anterior se conserva con sus limitaciones; faltantes no son confirmaciones."
+  }
 }
