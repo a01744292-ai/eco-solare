@@ -31,6 +31,7 @@ function guardarAjustes() {
     const datos = {};
     campos.forEach(id => datos[id] = numero(id));
     localStorage.setItem(AJUSTES, JSON.stringify(datos));
+    document.dispatchEvent(new Event("eco-solare-calendario-actualizado"));
   } catch { $("mensaje-solar").textContent = "No se pudieron guardar los parámetros en este navegador."; }
 }
 function resultadoLinea(contenedor, titulo, valor) {
