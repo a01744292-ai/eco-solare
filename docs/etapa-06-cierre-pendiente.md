@@ -7,3 +7,6 @@ No cerrar hasta validar cambios y registrar limitaciones. PDF definitivo y valid
 2026-12-04: B06-01/03/06 respaldados por 137 pruebas y acta etapa 07; B06-02 revisión conjunta de 12 capturas, B06-04/05 mejoras y pruebas nuevas pendientes de resultado; B06-07 pendiente aceptación del commit funcional nuevo. No alterar plan maestro hasta resultados.
 
 Corrección final: contraste financiero explícito, esquema de color y estabilización de capturas, ejes SVG compactos. Nueva meta 149. B06-02 inspección pendiente; B06-04/05 correcciones implementadas, validación pendiente; B06-07 pendiente. No cierre sin evidencia nueva.
+
+## Finalización funcional — 2026-12-04
+149/149 aprobadas en 47440061266 y Pages 47440060589, commit funcional 2af1b2a. JSON Chromium comprobados: 40+20 registros financieros, mínimo 13.38712:1; general 14/14, cuatro degradados no medidos. Sin defectos funcionales conocidos en el alcance probado. Pendiente aceptación visual de 12 capturas y acta definitiva. Ver [finalización funcional](etapa-06-finalizacion-funcional.md) y [checklist](etapa-06-validacion-final.md). Este estado actualiza los pendientes históricos anteriores.

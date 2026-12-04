@@ -23,3 +23,6 @@ Resultado final etapa 07: 137/137 en 47425434129; SHA 57f56af; artefacto Chromiu
 Etapa 06 aceptación: tres pruebas UX06 adicionales por navegador; meta 146 (32 + 38×3), evidencia JSON contraste sólido y capturas financieras móvil claro/oscuro. Gradientes se registran como no medidos. No equivale a conformidad WCAG completa.
 
 Correcciones finales UX06: 149 ejecuciones esperadas (32 + 39×3). Regresión de contraste de 5 etiquetas y 5 campos, temas iniciales y cambios; evidencia JSON con colores y relación. Prueba financiera ampliada a 320/360/390/1440 y capturas 390/1440 claro/oscuro; mínimo 9 px de etiqueta SVG computada a escala. No certifica WCAG completa.
+
+## Finalización funcional — 2026-12-04
+149/149 aprobadas en 47440061266 y Pages 47440060589, commit funcional 2af1b2a. JSON Chromium comprobados: 40+20 registros financieros, mínimo 13.38712:1; general 14/14, cuatro degradados no medidos. Sin defectos funcionales conocidos en el alcance probado. Pendiente aceptación visual de 12 capturas y acta definitiva. Ver [finalización funcional](../docs/etapa-06-finalizacion-funcional.md) y [checklist](../docs/etapa-06-validacion-final.md). Este estado actualiza los pendientes históricos anteriores.
