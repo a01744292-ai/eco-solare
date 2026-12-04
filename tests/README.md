@@ -13,3 +13,5 @@ Las pruebas no certifican instalaciones eléctricas, vigencia comercial, ni el d
 La proyección recuperada usa el costo agregado declarado y los datos de ahorro del mismo escenario; la prueba de integración comprueba invalidación al modificar parámetros y separación del presupuesto independiente.
 
 Etapa 06: UX48–53; pruebas de siete anchos y temas, capturas en artefactos. No equivalen a certificación WCAG ni prueba de dispositivo físico.
+
+Etapa 07: tests/etapa07-reporte.spec.cjs comprueba vista directa sin datos y transferencia de instantánea; T13 comprueba impresión desde la nueva vista y genera propuesta.pdf en Chromium. Línea base 122; nueva meta 128 ejecuciones. Inspección PDF pendiente.
