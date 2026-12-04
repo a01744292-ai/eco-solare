@@ -3,3 +3,5 @@ B06-01 reconciliación implementada; B06-02 sistema visual compartido implementa
 ## 18 criterios
 1 nombre, 2 logos, 3 paleta, 4 fuentes: implementados; 5 consistencia: pendiente revisión visual; 6 formularios: parcial; 7 navegación: parcial; 8 móvil: pruebas responsive previas aprobadas; 9 temas: pruebas previas aprobadas; 10 animación: conservada, movimiento reducido probado; 11 aula: validada en etapa 03; 12 catálogo: conteo dinámico probado; 13 finanzas: nueva visualización pendiente de validación; 14 accesibilidad: parcial; 15 conservación: regresión pendiente; 16 recursos PDF: documentados; 17 pruebas: pendiente nueva suite y revisión visual; 18 publicación: pendiente confirmar commit final.
 No cerrar hasta validar cambios y registrar limitaciones. PDF definitivo y validación integral corresponden a etapas 07 y 08.
+
+2026-12-04: B06-01/03/06 respaldados por 137 pruebas y acta etapa 07; B06-02 revisión conjunta de 12 capturas, B06-04/05 mejoras y pruebas nuevas pendientes de resultado; B06-07 pendiente aceptación del commit funcional nuevo. No alterar plan maestro hasta resultados.

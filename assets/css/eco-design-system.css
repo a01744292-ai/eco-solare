@@ -17,3 +17,13 @@ h1,h2,h3,h4,button{font-family:var(--eco-heading)}
 @media print{:root{color-scheme:light;--eco-focus:#087f91}.eco-help,.eco-screen-only{display:none!important}}
 
 .eco-flow-chart{margin:16px 0;color:inherit}.eco-flow-chart svg{display:block;width:100%;height:auto;max-height:280px}.eco-flow-chart figcaption{font-weight:700;margin-bottom:8px}.eco-flow-chart table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.eco-flow-chart th,.eco-flow-chart td{padding:8px;text-align:right;border-bottom:1px solid var(--line,#d6e4dc)}.eco-flow-chart th:first-child,.eco-flow-chart td:first-child{text-align:left}.eco-flow-chart summary{cursor:pointer}.eco-finance-metric{border-color:var(--line,#d6e4dc)}
+
+/* Accessible functional colors; preserve the institutional palette. */
+:root{--eco-control-border:#71847d;--eco-focus:#087f91}
+body :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--eco-focus);outline-offset:3px;box-shadow:0 0 0 2px var(--eco-white)}
+body :is(input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea){border-color:var(--eco-control-border)}
+.hero-note,.metric small{color:#526b65}
+.range-ends{color:#526b65}
+.graph text{fill:#526b65}
+.eco-table-scroll:focus-visible{outline:3px solid var(--eco-focus)}
+@media(prefers-color-scheme:dark){:root{--eco-control-border:#91a8ad;--eco-focus:#66d5df}.hero-note,.metric small,.range-ends{color:#bcd1d0}.graph text{fill:#bcd1d0}}

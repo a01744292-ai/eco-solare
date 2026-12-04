@@ -19,3 +19,5 @@ Etapa 07: tests/etapa07-reporte.spec.cjs comprueba vista directa sin datos y tra
 QA07-A/B/C: 3 escenarios adicionales por navegador; objetivo 137 = 32 unitarias + 35 por navegador. PDF completo en QA07-A (Chromium). Corrección de apertura condicional de consumo en catálogo.
 
 Resultado final etapa 07: 137/137 en 47425434129; SHA 57f56af; artefacto Chromium 15891795303, PDF QA de seis páginas inspeccionado. Ver docs/etapa-07-cierre.md.
+
+Etapa 06 aceptación: tres pruebas UX06 adicionales por navegador; meta 146 (32 + 38×3), evidencia JSON contraste sólido y capturas financieras móvil claro/oscuro. Gradientes se registran como no medidos. No equivale a conformidad WCAG completa.
