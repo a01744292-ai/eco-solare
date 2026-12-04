@@ -1,5 +1,5 @@
 # Plan maestro Eco Solare
-Actualización 2026-12-04. Estados anteriores conservados salvo cierre de Etapa 03.
+Actualización 2026-12-04. Cierre académico de Etapa 07; demás estados conservados.
 | Etapa | Estado |
 |---|---|
 | 01 Arquitectura e integración | Completada |
@@ -8,5 +8,5 @@ Actualización 2026-12-04. Estados anteriores conservados salvo cierre de Etapa 
 | 04 Modelos de ingeniería | Cerrada previamente |
 | 05 Motor económico | Cerrada previamente; recuperación funcional validada |
 | 06 Identidad y experiencia | En desarrollo |
-| 07 Reporte técnico-comercial | Pendiente; datos estructurados disponibles |
+| 07 Reporte técnico-comercial | Cerrada académicamente — [acta](etapa-07-cierre.md) |
 | 08 Validación integral | Pendiente |

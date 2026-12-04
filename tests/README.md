@@ -17,3 +17,5 @@ Etapa 06: UX48–53; pruebas de siete anchos y temas, capturas en artefactos. No
 Etapa 07: tests/etapa07-reporte.spec.cjs comprueba vista directa sin datos y transferencia de instantánea; T13 comprueba impresión desde la nueva vista y genera propuesta.pdf en Chromium. Línea base 122; nueva meta 128 ejecuciones. Inspección PDF pendiente.
 
 QA07-A/B/C: 3 escenarios adicionales por navegador; objetivo 137 = 32 unitarias + 35 por navegador. PDF completo en QA07-A (Chromium). Corrección de apertura condicional de consumo en catálogo.
+
+Resultado final etapa 07: 137/137 en 47425434129; SHA 57f56af; artefacto Chromium 15891795303, PDF QA de seis páginas inspeccionado. Ver docs/etapa-07-cierre.md.
