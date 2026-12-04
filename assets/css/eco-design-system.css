@@ -1,0 +1,17 @@
+/* Eco Solare: shared brand tokens and accessible defaults. Local module layouts remain authoritative. */
+:root{--eco-green:#08783f;--eco-navy:#092f4b;--eco-teal:#087f91;--eco-yellow:#ffad18;--eco-white:#fff;--eco-cream:#edf4f0;--eco-focus:#087f91;--eco-heading:Lato,Arial,sans-serif;--eco-body:"Source Sans 3",Arial,sans-serif;--eco-radius:12px;--eco-space:16px}
+body{font-family:var(--eco-body)}
+h1,h2,h3,h4,button{font-family:var(--eco-heading)}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--eco-focus);outline-offset:3px}
+:where(input,select,textarea){max-width:100%;min-width:0}
+:where(.cataloginfo,.solar-field,.metric,.savingcards>div,.fields>label){min-width:0;overflow-wrap:anywhere}
+.eco-table-scroll{overflow-x:auto;max-width:100%}
+.eco-help{font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}
+.eco-help summary{cursor:pointer;font-weight:700}
+.eco-finance-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:12px;margin-block:12px}
+.eco-finance-metric{border:1px solid currentColor;border-radius:var(--eco-radius);padding:12px;overflow-wrap:anywhere}
+.eco-finance-metric strong{display:block;font-family:var(--eco-heading);font-size:1.2rem}
+@media(prefers-color-scheme:dark){:root{--eco-focus:#66d5df}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:420px){.eco-finance-grid{grid-template-columns:1fr 1fr}.eco-finance-metric{padding:9px}.eco-finance-metric strong{font-size:1rem}}
+@media print{:root{color-scheme:light;--eco-focus:#087f91}.eco-help,.eco-screen-only{display:none!important}}
