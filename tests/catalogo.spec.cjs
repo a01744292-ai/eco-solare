@@ -7,12 +7,12 @@ test('catálogo móvil: referencias y advertencias',async({page})=>{await page.s
 
 test('importar consumo del aula y preparar reporte sin duplicar partidas',async({page})=>{
  await page.addInitScript(()=>{if(localStorage.getItem('eco-solare-inventario-v1')===null){localStorage.setItem('eco-solare-inventario-v1',JSON.stringify([{nombre:'Caso QA',cantidad:1,potencia:100,horas:6,dias:5}]));localStorage.setItem('eco-solare-solar-v1',JSON.stringify({'semanas-activas':40}));}});
- await open(page);await page.locator('#savings > details > summary').click();await page.locator('#use-aula-consumption').click();await expect(page.locator('#cons')).toHaveValue('10');await expect.poll(()=>page.evaluate(()=>window.ecoReportData?.()?.quote?.savings?.monthlyConsumptionKWh)).toBe(10);const r=await page.evaluate(()=>window.ecoReportData());expect(r.complete).toBe(false);expect(r.scenario.consumption.anual).toBe(120);expect(r.quote.referenceBudgetIncluded).toBe(false);expect(r.electricalVerified).toBe(false);
+ await open(page);{const d=page.locator('#cons').locator('xpath=ancestor::details[1]');if(!(await d.evaluate(e=>e.open)))await d.locator(':scope > summary').click();await expect(page.locator('#cons')).toBeVisible();}await page.locator('#use-aula-consumption').click();await expect(page.locator('#cons')).toHaveValue('10');await expect.poll(()=>page.evaluate(()=>window.ecoReportData?.()?.quote?.savings?.monthlyConsumptionKWh)).toBe(10);const r=await page.evaluate(()=>window.ecoReportData());expect(r.complete).toBe(false);expect(r.scenario.consumption.anual).toBe(120);expect(r.quote.referenceBudgetIncluded).toBe(false);expect(r.electricalVerified).toBe(false);
 });
 
 test('proyección recuperada: costo declarado, resultados y caducidad del reporte',async({page})=>{
  await open(page);await page.locator('#otherFixed').locator('xpath=ancestor::details[1]').locator(':scope > summary').click();await page.locator('#otherFixed').fill('1000');
- await page.locator('#savings > details > summary').click();await page.locator('#cons').fill('100');await page.locator('#customTariff').fill('4');
+ {const d=page.locator('#cons').locator('xpath=ancestor::details[1]');if(!(await d.evaluate(e=>e.open)))await d.locator(':scope > summary').click();await expect(page.locator('#cons')).toBeVisible();}await page.locator('#cons').fill('100');await page.locator('#customTariff').fill('4');
  await expect.poll(()=>page.evaluate(()=>window.ecoQuoteSnapshot?.savings?.tariffLow)).toBe(4);
  await page.locator('#finance-stage05 details.optional > summary').click();await page.locator('#fin-run').click();await expect(page.locator('#fin-results')).toContainText('VAN:');
  const data=await page.evaluate(()=>window.ecoReportData());expect(data.financialProjection.valid).toBe(true);expect(data.financialProjection.inputs.cost).toBe(data.quote.scenarioTotalMXN);expect(data.financialProjection.referenceBudgetIncluded).toBe(false);

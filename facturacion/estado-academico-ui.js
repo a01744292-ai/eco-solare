@@ -2,6 +2,7 @@ import {resumirAula} from "../js/balance-energia.mjs";
 import {readScenario,reportSnapshot,KEYS} from "../js/estado-academico.mjs";
 const $=id=>document.getElementById(id);
 const input=$("cons"),tariff=$("customTariff"),status=$("aula-import-status");
+const reportStatus=document.createElement("p");reportStatus.setAttribute("role","status");reportStatus.className="fine";$("print").parentElement.after(reportStatus);
 let linked=false;
 function sync(){
  const scenario=readScenario();
@@ -23,10 +24,11 @@ window.ecoReportData=()=>{
  return {...reportSnapshot(scenario,quote,referenceBudget),equipment,components,consumptionSource:linked?"Inventario académico":"Entrada manual o predeterminada",financialProjection:window.ecoFinancialProjection||null};
 };
 $("print").addEventListener("click",()=>{
- if(!window.ecoQuoteSnapshot){status.textContent="Espera a que se actualice la propuesta antes de generar el reporte.";return;}
- try{sessionStorage.setItem("eco-report-v1",JSON.stringify({...window.ecoReportData(),generatedAt:new Date().toISOString()}));location.href="../reporte/";}catch{status.textContent="No se pudo conservar la instantánea en este navegador.";}
+ if(!window.ecoQuoteSnapshot){reportStatus.textContent="Espera a que se actualice la propuesta antes de generar el reporte.";return;}
+ try{sessionStorage.setItem("eco-report-v1",JSON.stringify({...window.ecoReportData(),generatedAt:new Date().toISOString()}));location.href="../reporte/";}catch{reportStatus.textContent="No se pudo conservar la instantánea en este navegador.";}
 });
 $("export-academic-report").addEventListener("click",()=>{
+ if(!window.ecoQuoteSnapshot){reportStatus.textContent="Espera a que se actualice la propuesta antes de exportar.";return;}
  const data=window.ecoReportData(),url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
  const a=document.createElement("a");a.href=url;a.download="eco-solare-escenario-academico.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
