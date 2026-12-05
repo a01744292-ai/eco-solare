@@ -5,19 +5,22 @@ Inspeccionar individualmente cada PNG a tamaño suficiente; segmentar capturas l
 
 | Captura | Aprobado | Defecto crítico | Observación no bloqueante | Evidencia |
 |---|---|---|---|---|
-| dark-1440-inicio.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / dark-1440-inicio.png |
-| light-390-laboratoriosolarhtml.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / light-390-laboratoriosolarhtml.png |
-| dark-390-laboratoriosolarhtml.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / dark-390-laboratoriosolarhtml.png |
-| light-1440-laboratoriosolarhtml.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / light-1440-laboratoriosolarhtml.png |
-| dark-1440-laboratoriosolarhtml.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / dark-1440-laboratoriosolarhtml.png |
-| light-390-facturacion.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / light-390-facturacion.png |
-| dark-390-facturacion.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / dark-390-facturacion.png |
-| light-1440-facturacion.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / light-1440-facturacion.png |
-| dark-1440-facturacion.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / dark-1440-facturacion.png |
-| finanzas-dark-390.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / finanzas-dark-390.png |
-| finanzas-light-1440.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / finanzas-light-1440.png |
-| finanzas-dark-1440.png | Pendiente | Por evaluar | Por evaluar | Artefacto 15894574998 / finanzas-dark-1440.png |
+| dark-1440-inicio.png | Sí | Ninguno | Identidad y distribución correctas | Artefacto 15894574998 / dark-1440-inicio.png |
+| light-390-laboratoriosolarhtml.png | Condicional | Ninguno observado | Tabla desplazable; prueba dinámica pendiente | Artefacto 15894574998 / light-390-laboratoriosolarhtml.png |
+| dark-390-laboratoriosolarhtml.png | Condicional | Ninguno observado | Tabla desplazable; prueba dinámica pendiente | Artefacto 15894574998 / dark-390-laboratoriosolarhtml.png |
+| light-1440-laboratoriosolarhtml.png | Sí | Ninguno | Controles y tabla legibles | Artefacto 15894574998 / light-1440-laboratoriosolarhtml.png |
+| dark-1440-laboratoriosolarhtml.png | Sí | Ninguno | Controles y tabla legibles | Artefacto 15894574998 / dark-1440-laboratoriosolarhtml.png |
+| light-390-facturacion.png | No | Contraste de tres etiquetas | Corrección implementada; nueva captura pendiente | Artefacto 15894574998 / light-390-facturacion.png |
+| dark-390-facturacion.png | Sí | Ninguno | Distribución correcta | Artefacto 15894574998 / dark-390-facturacion.png |
+| light-1440-facturacion.png | No | Contraste de tres etiquetas | Corrección implementada; nueva captura pendiente | Artefacto 15894574998 / light-1440-facturacion.png |
+| dark-1440-facturacion.png | Sí | Ninguno | Indicadores legibles | Artefacto 15894574998 / dark-1440-facturacion.png |
+| finanzas-dark-390.png | Sí | Ninguno | Indicadores y tabla visibles | Artefacto 15894574998 / finanzas-dark-390.png |
+| finanzas-light-1440.png | Sí | Ninguno | Etiquetas y gráfica legibles | Artefacto 15894574998 / finanzas-light-1440.png |
+| finanzas-dark-1440.png | Sí | Ninguno | Sin superposición crítica | Artefacto 15894574998 / finanzas-dark-1440.png |
 
 Defecto crítico: texto/controles esenciales ilegibles, contenido necesario cortado, solapamiento que impide uso, navegación inaccesible en recorrido, incoherencia de datos. Preferencias estéticas sin perjuicio funcional son observaciones no bloqueantes. No exigir perfección estética ni certificación WCAG. Las tres capturas de inicio aceptadas históricamente pueden revisarse de nuevo si el CSS compartido afecta su contenido. No repetir la suite 149/149 por cambios exclusivamente documentales.
 
 Al aprobar: completar los 18 criterios y siete bloqueadores a partir de [finalización funcional](etapa-06-finalizacion-funcional.md), crear etapa-06-cierre.md con fecha, SHA funcional, pruebas, despliegue, contraste, matriz de capturas y límites; enlazar desde auditoría, cierre pendiente, tests/README.md y plan maestro. Cambiar únicamente etapa 06 a Cerrada académicamente. Commit documental verificable. Si hay defecto crítico, no cerrar hasta resolverlo. No iniciar etapa 08.
+
+## Intervención 8
+Registro histórico de las 12 inspecciones de intervención 6 (8 aprobadas, 2 condicionales, 2 con defecto). No se repitieron en esta intervención. Corrección CSS específica de pantalla para #propuesta .metric small; prueba existente ampliada para contraste compuesto, impresión y desplazamiento de tabla. Pendiente CI de 170 ejecuciones y nueva inspección de las capturas corregidas. No emitir acta definitiva antes de aceptación.

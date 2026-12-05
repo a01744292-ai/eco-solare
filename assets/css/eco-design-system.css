@@ -31,3 +31,6 @@ body :is(input:not([type=range]):not([type=checkbox]):not([type=radio]),select,t
 /* Financial chart: compact coordinate space preserves readable labels on phones. */
 .eco-flow-chart svg{max-width:448px;max-height:none;margin-inline:auto;overflow:visible}
 @media(max-width:420px){.eco-flow-chart{margin-inline:0}.eco-flow-chart svg{width:100%}.eco-flow-chart th,.eco-flow-chart td{padding:6px}}
+
+/* Proposal cards use a dark gradient in both screen themes. */
+@media screen{#propuesta .metric small{color:#fff}}

@@ -13,3 +13,6 @@ Entrega personal en plataforma educativa a cargo del alumno. No esperar estos in
 
 ## Protocolo agrupado futuro
 Abrir https://a01744292-ai.github.io/eco-solare/ en PC incógnito y teléfono físico, recorrer inicio, consumo, laboratorio y cotizador, generar reporte académico de su escenario y comprobar autoría y datos en privado. Informar resultado por dispositivo, navegador y defecto observado si existe. Aportar cinco checklists originales si no se recuperan; no publicar datos personales. Aún no se solicita ejecución: quedan actividades automatizables.
+
+## Intervención 8 — corrección residual
+Línea base a8d9e2a: validación 47467617316 170/170 (38+44×3), Pages 47467616274 exitoso. 08.2 y 08.3 aceptadas; 08.4 aceptada en alcance automatizado histórico. Las 12 inspecciones históricas se registraron en docs/etapa-06-validacion-final.md. Se corrigió exclusivamente el color de las tres etiquetas de propuesta en pantalla, conservando impresión y laboratorio. Se amplió la prueba existente: contraste de extremos del degradado con composición alfa, impresión y desplazamiento horizontal real de tabla. Meta permanece 170; nueva CI y capturas pendientes. No se alteraron motores. Acceso público independiente pendiente de comprobación humana debido al DNS histórico; originales de checklists pendientes. No cerrar etapa 06 hasta aceptación de corrección.
