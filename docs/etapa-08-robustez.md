@@ -1,0 +1,2 @@
+# Robustez 08.4
+T05/T15/T17, QA07 reporte directo, y QA08-M06 cubren entradas inválidas, tarifa, errores al cargar, instantánea ausente y generación cero. Nuevas QA08-R01 almacenamiento corrupto en cotizador y R02 invalidación de proyección ante horizonte 31, 0 y vacío, recuperación a 12, ausencia de errores JS y valores no finitos visibles. Pendientes CI. Quedan auditoría de enlaces/recursos, recorrido público y demás extremos no cubiertos. No se inspeccionaron capturas de etapa 06 en esta intervención.

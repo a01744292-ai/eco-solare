@@ -10,3 +10,6 @@ Actualización: 2026-12-04, intervención 2.
 | 08.5 | Protocolo preparado; no se solicita input ahora |
 | 08.6 | Pendiente |
 Nueva meta: 38 Node + 39×3 =155 ejecuciones. No se detectó defecto funcional nuevo en revisión dirigida; no se cambió código de aplicación. Artefacto histórico 15894574998, capturas no inspeccionadas en esta intervención. Matriz provisional por falta de originales completos. Siguiente: recuperar resultados CI, corregir fallos demostrados, completar aceptación visual y comenzar integración/robustez. Actualizar este registro y generar prompt siguiente hasta cierre o input humano indispensable.
+
+## Intervención 3 — 2026-12-04
+Ejecución 47466816819: 38/38 Node, seis QA08-M01–06 aprobadas; Chromium y Firefox 39/39 cada uno; WebKit 39/39. Pages 47466816011 exitoso. Valores esperados acreditados dentro de tolerancias; no se registraron errores individuales exactos. 08.2 aceptada para casos matemáticos definidos. Nueva cobertura: QA08-I01 exportación vigente, I02 sincronización entre pestañas, R01 almacenamiento corrupto, R02 parámetros inválidos y recuperación. Nueva meta 167 (38+43×3). Pendiente ejecución de nuevas pruebas. No cambia código de aplicación.

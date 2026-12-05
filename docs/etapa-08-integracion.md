@@ -1,0 +1,2 @@
+# Integración 08.3
+QA07-A/B/C y catálogo histórico acreditan transferencia, escenario modificado, independencia presupuestaria, PDF y ausencia de datos obsoletos en parámetros específicos. T03/T04 acreditan persistencia y CSV. Se añaden QA08-I01 exportación JSON posterior a edición e invalidación de proyección; I02 sincronización de inventario/calendario entre pestañas y conservación de entrada manual. Pendientes resultados CI. No se certifica integración exhaustiva ni diseño eléctrico real.

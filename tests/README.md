@@ -26,3 +26,6 @@ Correcciones finales UX06: 149 ejecuciones esperadas (32 + 39×3). Regresión de
 
 ## Finalización funcional — 2026-12-04
 149/149 aprobadas en 47440061266 y Pages 47440060589, commit funcional 2af1b2a. JSON Chromium comprobados: 40+20 registros financieros, mínimo 13.38712:1; general 14/14, cuatro degradados no medidos. Sin defectos funcionales conocidos en el alcance probado. Pendiente aceptación visual de 12 capturas y acta definitiva. Ver [finalización funcional](../docs/etapa-06-finalizacion-funcional.md) y [checklist](../docs/etapa-06-validacion-final.md). Este estado actualiza los pendientes históricos anteriores.
+
+## Intervención 3 — 2026-12-04
+Ejecución 47466816819: 38/38 Node, seis QA08-M01–06 aprobadas; Chromium y Firefox 39/39 cada uno; WebKit 39/39. Pages 47466816011 exitoso. Valores esperados acreditados dentro de tolerancias; no se registraron errores individuales exactos. 08.2 aceptada para casos matemáticos definidos. Nueva cobertura: QA08-I01 exportación vigente, I02 sincronización entre pestañas, R01 almacenamiento corrupto, R02 parámetros inválidos y recuperación. Nueva meta 167 (38+43×3). Pendiente ejecución de nuevas pruebas. No cambia código de aplicación.

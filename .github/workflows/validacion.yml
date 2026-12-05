@@ -49,7 +49,7 @@ jobs:
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && exit 0; sleep 1; done
           exit 1
       - name: Test checked-out source
-        run: npx playwright test tests/te1020.spec.cjs tests/catalogo.spec.cjs tests/etapa06-ux.spec.cjs tests/etapa07-reporte.spec.cjs --browser=${{ matrix.browser }} --workers=2 --reporter=list,html,json --trace=retain-on-failure
+        run: npx playwright test tests/te1020.spec.cjs tests/catalogo.spec.cjs tests/etapa06-ux.spec.cjs tests/etapa07-reporte.spec.cjs tests/etapa08-integracion.spec.cjs tests/etapa08-robustez.spec.cjs --browser=${{ matrix.browser }} --workers=2 --reporter=list,html,json --trace=retain-on-failure
         env:
           ECO_URL: http://127.0.0.1:8765/
           PLAYWRIGHT_JSON_OUTPUT_FILE: results.json
