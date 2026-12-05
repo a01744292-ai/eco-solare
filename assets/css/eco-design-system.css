@@ -34,3 +34,6 @@ body :is(input:not([type=range]):not([type=checkbox]):not([type=radio]),select,t
 
 /* Proposal cards use a dark gradient in both screen themes. */
 @media screen{#propuesta .metric small{color:#fff}}
+
+/* Preserve the original proposal print palette in both color schemes. */
+@media print{#propuesta .metric small{color:#092f4b}}

@@ -24,3 +24,6 @@ Al aprobar: completar los 18 criterios y siete bloqueadores a partir de [finaliz
 
 ## Intervención 8
 Registro histórico de las 12 inspecciones de intervención 6 (8 aprobadas, 2 condicionales, 2 con defecto). No se repitieron en esta intervención. Corrección CSS específica de pantalla para #propuesta .metric small; prueba existente ampliada para contraste compuesto, impresión y desplazamiento de tabla. Pendiente CI de 170 ejecuciones y nueva inspección de las capturas corregidas. No emitir acta definitiva antes de aceptación.
+
+## Intervención 9 — corrección de impresión
+Validación 47468739859 del commit 7b37abd: 167/170, 38 Node y 43 por navegador. Los tres fallos corresponden a UX06 contraste efectivo: impresión esperaba rgb(9,47,75), obtuvo rgb(82,107,101) por cascada CSS compartida. Despliegue 47468738232 exitoso. Se añade únicamente regla @media print específica #propuesta .metric small con #092f4b; se conserva íntegra la prueba y meta 170. Pendientes nueva CI, comprobación de desplazamiento y segundo tema, inspección de dos capturas corregidas. No se cierra etapa 06 todavía. Artefacto Chromium de ejecución fallida 15910637731, no acredita aceptación definitiva.
